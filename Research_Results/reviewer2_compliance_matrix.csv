@@ -1,0 +1,38 @@
+Reviewer_comment,Requirement,Notebook_section,Executed_experiment,Exported_evidence,Status
+1,Chronological train/validation/test protocol replaces random 80:20 holdouts,09-10,Expanding-window folds + holdout,fold_boundaries.csv; chronological_split.png,Complete
+1,Random-split results only as limited supplementary evidence,22,Stated in draft text,manuscript_revision_text.md,Complete
+1,Rolling-origin/expanding-window backtesting for all five stacks (3 or 5 folds justified),"10, 15-16",All 5 stacks on identical folds,temporal_performance_per_fold.csv,Complete
+1,"Date/time boundaries, train/val/test lengths, horizon, overlap, embargo specified",10,Fold-boundary table,fold_boundaries.csv; dataset_partition_summary.csv,Complete
+1,"Preprocessing, feature selection and tuning fitted within each training history",11-15,"Fold-specific scalers, selection, Optuna",feature_selection_per_fold.csv; optuna_trials.csv,Complete
+1,All five full stacks rerun on the same temporal folds,13-15,Forward-only stacks per fold,five_model_predictions.csv,Complete
+1,Per-fold MAE/RMSE/R2 + additional metrics + aggregate; untouched future holdout,"16, 18","Per-fold, pooled, holdout",temporal_performance_aggregate.csv; final_holdout_metrics.csv,Complete
+1,"Evidence: chronological split schematic, fold table, five-model temporal table","10, 16, 21",Figures/tables,chronological_evaluation_schematic.png; five_model_temporal_performance_table.csv,Complete
+2,"Target, issue time, lead time, look-back, target timestamp with indexing equation",08,Equations + assertions,tensor_construction_example.csv; forecast_timeline.png,Complete
+2,Timestamp semantics (interval start/end) and timezone,"04, 08",Empirical diurnal-centroid check,timestamp_audit.csv; timestamp_convention_diagnostic.csv,Complete — assumption disclosed (provider metadata needed to verify)
+2,Missing-hour handling and target/weather alignment,04-07,Fill values -> missing; samples excluded,sample_exclusion_audit.csv; target_scaling_parameters.json,Complete
+2,Predictor availability audit incl. reporting delay and forecast-vs-observation status,06,Availability table,predictor_availability.csv,Complete
+2,Reporting delay of each predictor verified from source metadata,06,"Delay configurable, evidence from fill tail",predictor_availability.csv,"UNRESOLVED — requires source metadata not contained in the CSV (flagged, not invented)"
+2,Contemporaneous predictors removed/lagged; original task labelled estimation; forecasting rerun,05-07,Redesign to 1-h-ahead,leakage_audit.csv; engineered_feature_catalog.csv,Complete
+2,"Sequence construction, tensor dimensions, target shift, masking/padding",07-08,"(n, L, q) tensors, exclusion instead of padding",tensor_construction_example.csv,Complete
+2,BiLSTM/BiGRU restricted to history; TCN causal; no timestamps beyond issue time,"08, 11",Assertions + causal test,validation_checks.csv,Complete
+2,Same information protocol for every model and baseline,17,Matched-protocol baselines,matched_protocol_baseline_table.csv,Complete
+3,Outer chronological folds and separate inner time-respecting folds; final window untouched,"10, 12, 18",Nested design + HoldoutGuard,fold_boundaries.csv; model_selection.json,Complete
+3,"Optuna sampler, objective, spaces, budgets, seeds, early stopping, pruning, stopping rules",12,Search-space table,optuna_search_space_table.csv; optuna_best_parameters.json,Complete
+3,Forward-only OOF base predictions within each outer training partition,13-14,OOF blocks,configuration1_oof_predictions.csv; configuration2_oof_predictions.csv,Complete
+3,Meta-learner trained only on valid OOF rows; initial rows without history excluded,15,Assertions,validation_checks.csv; fold_boundaries.csv,Complete
+3,Refit base learners on outer training; test meta-features; transformations inside folds,13-15,Refit -> test,base_learner_outer_test_predictions.csv,Complete
+3,Separate workflow/pseudocode for both configurations,21,Diagrams + pseudocode,oof_workflow_configuration1.png; oof_workflow_configuration2.png; nested_cv_oof_pseudocode.md,Complete
+3,Rerun pipeline where original tuning used test information or random folds,12-18,Full rerun,optuna_trials.csv; original_pipeline_inventory.csv,Complete
+4,Remove equivalence claims; p = 0.185 interpreted as insufficient evidence,19,Revised text,revised_section_6_6.md,Complete
+4,Replace N = 3 seed t-tests; compare on common chronological windows,19,Aligned forecasts,paired_model_comparisons.csv,Complete
+4,"Paired differences, 95% CIs for dependent data, effect sizes",19,Block bootstrap,confidence_intervals.csv; block_length_sensitivity.csv,Complete
+4,Diebold-Mariano where appropriate; folds not treated as independent,19,DM + HAC,dm_lag_sensitivity.csv; per_fold_pairwise_differences.csv,Complete
+4,Holm-Bonferroni correction,19,Holm,holm_adjusted_tests.csv,Complete
+4,Seed variability distinguished from generalisation,18-19,Seed reruns,seed_variability_holdout.csv; variability_decomposition.csv,Complete
+4,Revised statistical table and Section 6.6 text,19,Auto text,paired_model_comparisons.csv; revised_section_6_6.md; statistical_comparison.png,Complete
+5,State whether DL meta-features were excluded from computation or hidden,"03, 20",Inventory: computed then hidden,original_pipeline_inventory.csv,Complete
+5,Full-model SHAP for all meta-features of the fitted stacking predictor,20,TreeSHAP x 5,DL_XGB_full_shap.png; DL_LGBM_full_shap.png; DL_CatBoost_full_shap.png; Mix_RF_full_shap.png; Mix_ET_full_shap.png; shap_feature_importance.csv,Complete
+5,Original-variable-only plots labelled partial,20,Partial panels,DL_XGB_original_variables_partial_shap.png; DL_LGBM_original_variables_partial_shap.png; DL_CatBoost_original_variables_partial_shap.png; Mix_RF_original_variables_partial_shap.png; Mix_ET_original_variables_partial_shap.png,Complete
+5,"No 'corrections beyond DL layer' claim; dependence, background and limitations discussed","20, 22",Correlation heatmaps + text,meta_feature_high_correlations.csv; manuscript_revision_text.md,Complete
+5,Explainer/output space clarified (W/m2) and additivity checked,20,Method table,shap_method_details.csv,Complete
+Data,Exact NASA POWER grid-cell coordinates and raw (unnormalised) predictors,04-05,Coordinates assumed; target reconstructed,target_scaling_parameters.json,"UNRESOLVED — requires source metadata not contained in the CSV (flagged, not invented)"

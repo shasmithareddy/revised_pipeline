@@ -1,0 +1,5 @@
+Partition,Start,End,N_samples,Share_of_samples_pct
+Development period (all),2021-10-06 22:00:00,2024-01-05 23:00:00,19706,79.9561795017447
+Final training (development minus embargo),2021-10-06 22:00:00,2024-01-04 23:00:00,19682,79.85880061673294
+Embargo before holdout,2024-01-05 00:00:00,2024-01-05 23:00:00,24,0.09737888501176661
+Final future holdout (LOCKED),2024-01-06 00:00:00,2024-07-30 22:00:00,4940,20.043820498255293

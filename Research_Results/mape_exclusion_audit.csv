@@ -1,0 +1,5 @@
+Evaluation_set,N_hours,N_night_obs_lt_daylight_threshold,N_day,N_excluded_from_MAPE,Excluded_pct,MAPE_threshold_Wm2,N_exact_zero_obs
+Fold1,3648,2048,1600,2123,58.19627192982456,50.0,1928
+Fold2,3648,1740,1908,1854,50.82236842105263,50.0,1605
+Fold3,3672,1982,1690,2031,55.31045751633987,50.0,1861
+FinalHoldout,4940,2472,2468,2629,53.21862348178138,50.0,2283

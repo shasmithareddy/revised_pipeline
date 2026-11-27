@@ -1,0 +1,9 @@
+Model,Input_shape,Parameters_original_config,Layers,Original_hyperparameters
+BiLSTM,"(batch, 24, 12)",80705.0,Bidirectional -> Bidirectional -> Dense,"{""units1"": 64, ""units2"": 32, ""dropout"": 0.0, ""learning_rate"": 0.001, ""batch_size"": 64}"
+BiGRU,"(batch, 24, 12)",61121.0,Bidirectional -> Bidirectional -> Dense,"{""units1"": 64, ""units2"": 32, ""dropout"": 0.0, ""learning_rate"": 0.001, ""batch_size"": 64}"
+TCN,"(batch, 24, 12)",89729.0,InputLayer -> Conv1D -> Dropout -> Conv1D -> Conv1D -> Dropout -> Add -> Activation -> Conv1D -> Dropout -> Conv1D -> Dropout -> Add -> Activation -> Conv1D -> Dropout -> Conv1D -> Dropout -> Add -> Activation -> Conv1D -> Dropout -> Conv1D -> Dropout -> Add -> Activation -> Lambda -> Dense,"{""nb_filters"": 64, ""kernel_size"": 3, ""dropout_rate"": 0.1, ""dilation_depth"": 4, ""learning_rate"": 0.001, ""batch_size"": 64}"
+XGBoost,"(batch, n_selected_features)",,XGBRegressor,"{""n_estimators"": 200, ""learning_rate"": 0.05, ""max_depth"": 5}"
+LGBM,"(batch, n_selected_features)",,LGBMRegressor,"{""n_estimators"": 200, ""learning_rate"": 0.05}"
+CatBoost,"(batch, n_selected_features)",,CatBoostRegressor,"{""iterations"": 200, ""learning_rate"": 0.05}"
+RF,"(batch, n_selected_features)",,RandomForestRegressor,"{""n_estimators"": 200}"
+ET,"(batch, n_selected_features)",,ExtraTreesRegressor,"{""n_estimators"": 200}"

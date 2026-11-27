@@ -1,0 +1,656 @@
+Section,Check,Passed,Detail
+03,Normalised column names are unique,True,
+03,Target and Datetime columns present,True,target=Solar_Radiation_All_Sky
+04,No unparseable timestamps,True,
+04,Hourly grid complete or reindexed,True,
+05,Fold-fitted min-max scaling cancels any prior global affine scaling,True,max abs diff = 8.88e-16
+05,Released target column has a fill-value signature (needed to recover the physical scale),True,"min 0.0, night level 0.473949388"
+05,Night-time level reconstructs to 0 W/m2,True,
+05,Reconstructed GHI maximum physically plausible (700-1400 W/m2),True,max = 1108.8 W/m2
+06,No future observed weather admitted,True,
+07,Calendar column Month matches the CSV,True,
+07,Calendar column Day_of_Week matches the CSV,True,
+07,Recomputed Air_Temperature_Lag_1 reproduces the CSV column,True,
+07,Recomputed Air_Temperature_Lag_2 reproduces the CSV column,True,
+07,Recomputed Air_Temperature_Lag_3 reproduces the CSV column,True,
+07,Recomputed Humidity_Lag_1 reproduces the CSV column,True,
+07,Recomputed Humidity_Lag_2 reproduces the CSV column,True,
+07,Recomputed Humidity_Lag_3 reproduces the CSV column,True,
+07,Recomputed Wind_Speed_Lag_1 reproduces the CSV column,True,
+07,Recomputed Wind_Speed_Lag_2 reproduces the CSV column,True,
+07,Recomputed Wind_Speed_Lag_3 reproduces the CSV column,True,
+07,Recomputed Temp_Rolling_Mean reproduces the CSV column,True,
+07,Recomputed Temp_Rolling_Std reproduces the CSV column,True,
+07,Recomputed Humidity_Rolling_Mean reproduces the CSV column,True,
+07,Recomputed Humidity_Rolling_Std reproduces the CSV column,True,
+07,Recomputed Wind_Speed_Rolling_Mean reproduces the CSV column,True,
+07,Recomputed Wind_Speed_Rolling_Std reproduces the CSV column,True,
+07,Recomputed Precipitation_Rolling_Mean reproduces the CSV column,True,
+07,Recomputed Precipitation_Rolling_Std reproduces the CSV column,False,
+09,Development and holdout are disjoint and ordered,True,
+10,Forward-only: Fold1 outer train -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+10,Forward-only: Fold1 inner tuning fold 1,True,last training label available 2022-04-07 00:00:00 + embargo 24 h <= first eval issue 2022-04-08 00:00:00
+10,Forward-only: Fold1 inner tuning fold 2,True,last training label available 2022-06-06 00:00:00 + embargo 24 h <= first eval issue 2022-06-07 00:00:00
+10,Forward-only: Fold1 inner tuning fold 3,True,last training label available 2022-08-05 00:00:00 + embargo 24 h <= first eval issue 2022-08-06 00:00:00
+10,Forward-only: Fold1 OOF block 1,True,last training label available 2022-02-28 03:00:00 + embargo 24 h <= first eval issue 2022-03-01 03:00:00
+10,Forward-only: Fold1 OOF block 2,True,last training label available 2022-05-11 18:00:00 + embargo 24 h <= first eval issue 2022-05-12 18:00:00
+10,Forward-only: Fold1 OOF block 3,True,last training label available 2022-07-23 09:00:00 + embargo 24 h <= first eval issue 2022-07-24 09:00:00
+10,Forward-only: Fold1 deep-learning early-stopping split,True,last training label available 2022-08-28 16:00:00 + embargo 24 h <= first eval issue 2022-08-29 16:00:00
+10,Forward-only: Fold2 outer train -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+10,Forward-only: Fold2 inner tuning fold 1,True,last training label available 2022-09-06 00:00:00 + embargo 24 h <= first eval issue 2022-09-07 00:00:00
+10,Forward-only: Fold2 inner tuning fold 2,True,last training label available 2022-11-05 00:00:00 + embargo 24 h <= first eval issue 2022-11-06 00:00:00
+10,Forward-only: Fold2 inner tuning fold 3,True,last training label available 2023-01-04 00:00:00 + embargo 24 h <= first eval issue 2023-01-05 00:00:00
+10,Forward-only: Fold2 OOF block 1,True,last training label available 2022-04-29 22:00:00 + embargo 24 h <= first eval issue 2022-04-30 22:00:00
+10,Forward-only: Fold2 OOF block 2,True,last training label available 2022-08-10 23:00:00 + embargo 24 h <= first eval issue 2022-08-11 23:00:00
+10,Forward-only: Fold2 OOF block 3,True,last training label available 2022-11-21 23:00:00 + embargo 24 h <= first eval issue 2022-11-22 23:00:00
+10,Forward-only: Fold2 deep-learning early-stopping split,True,last training label available 2023-01-12 11:00:00 + embargo 24 h <= first eval issue 2023-01-13 11:00:00
+10,Forward-only: Fold3 outer train -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+10,Forward-only: Fold3 inner tuning fold 1,True,last training label available 2023-02-05 00:00:00 + embargo 24 h <= first eval issue 2023-02-06 00:00:00
+10,Forward-only: Fold3 inner tuning fold 2,True,last training label available 2023-04-06 00:00:00 + embargo 24 h <= first eval issue 2023-04-07 00:00:00
+10,Forward-only: Fold3 inner tuning fold 3,True,last training label available 2023-06-05 00:00:00 + embargo 24 h <= first eval issue 2023-06-06 00:00:00
+10,Forward-only: Fold3 OOF block 1,True,last training label available 2022-06-29 17:00:00 + embargo 24 h <= first eval issue 2022-06-30 17:00:00
+10,Forward-only: Fold3 OOF block 2,True,last training label available 2022-11-10 03:00:00 + embargo 24 h <= first eval issue 2022-11-11 03:00:00
+10,Forward-only: Fold3 OOF block 3,True,last training label available 2023-03-23 14:00:00 + embargo 24 h <= first eval issue 2023-03-24 14:00:00
+10,Forward-only: Fold3 deep-learning early-stopping split,True,last training label available 2023-05-29 07:00:00 + embargo 24 h <= first eval issue 2023-05-30 07:00:00
+10,Forward-only: FinalHoldout inner tuning fold 1,True,last training label available 2023-07-08 00:00:00 + embargo 24 h <= first eval issue 2023-07-09 00:00:00
+10,Forward-only: FinalHoldout inner tuning fold 2,True,last training label available 2023-09-06 00:00:00 + embargo 24 h <= first eval issue 2023-09-07 00:00:00
+10,Forward-only: FinalHoldout inner tuning fold 3,True,last training label available 2023-11-05 00:00:00 + embargo 24 h <= first eval issue 2023-11-06 00:00:00
+10,Forward-only: FinalHoldout OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+10,Forward-only: FinalHoldout OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+10,Forward-only: FinalHoldout OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+10,Forward-only: FinalHoldout deep-learning early-stopping split,True,last training label available 2023-10-13 23:00:00 + embargo 24 h <= first eval issue 2023-10-14 23:00:00
+10,Outer test windows are consecutive and non-overlapping,True,
+10,Outer training windows expand,True,
+10,Last outer test window ends before the holdout,True,
+11,TCN is causal (outputs before a perturbed step are unchanged),True,backend: native causal dilated Conv1D residual TCN (keras-tcn import failed: ModuleNotFoundError: No module named 'tcn')
+07,Calendar column Month matches the CSV,True,
+07,Calendar column Day_of_Week matches the CSV,True,
+07,Recomputed Air_Temperature_Lag_1 reproduces the CSV column,True,
+07,Recomputed Air_Temperature_Lag_2 reproduces the CSV column,True,
+07,Recomputed Air_Temperature_Lag_3 reproduces the CSV column,True,
+07,Recomputed Humidity_Lag_1 reproduces the CSV column,True,
+07,Recomputed Humidity_Lag_2 reproduces the CSV column,True,
+07,Recomputed Humidity_Lag_3 reproduces the CSV column,True,
+07,Recomputed Wind_Speed_Lag_1 reproduces the CSV column,True,
+07,Recomputed Wind_Speed_Lag_2 reproduces the CSV column,True,
+07,Recomputed Wind_Speed_Lag_3 reproduces the CSV column,True,
+07,Recomputed Temp_Rolling_Mean reproduces the CSV column,True,
+07,Recomputed Temp_Rolling_Std reproduces the CSV column,True,
+07,Recomputed Humidity_Rolling_Mean reproduces the CSV column,True,
+07,Recomputed Humidity_Rolling_Std reproduces the CSV column,True,
+07,Recomputed Wind_Speed_Rolling_Mean reproduces the CSV column,True,
+07,Recomputed Wind_Speed_Rolling_Std reproduces the CSV column,True,
+07,Recomputed Precipitation_Rolling_Mean reproduces the CSV column,True,
+07,Recomputed Precipitation_Rolling_Std reproduces the CSV column,True,
+07,Recomputed Temp_Humidity_Interaction reproduces the CSV column,True,
+07,"All valid samples have finite features, sequences and target",True,
+08,target_time = issue_time + h for every sample,True,
+08,Window end = issue_time - d for every sample,True,
+08,Window length = L for every sample,True,
+08,No sequence timestamp after the issue time (bidirectional layers see history only),True,
+08,Materialised windows equal the raw rows at their labelled timestamps,True,
+09,Development and holdout are disjoint and ordered,True,
+10,Forward-only: Fold1 outer train -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+10,Forward-only: Fold1 inner tuning fold 1,True,last training label available 2022-04-07 00:00:00 + embargo 24 h <= first eval issue 2022-04-08 00:00:00
+10,Forward-only: Fold1 inner tuning fold 2,True,last training label available 2022-06-06 00:00:00 + embargo 24 h <= first eval issue 2022-06-07 00:00:00
+10,Forward-only: Fold1 inner tuning fold 3,True,last training label available 2022-08-05 00:00:00 + embargo 24 h <= first eval issue 2022-08-06 00:00:00
+10,Forward-only: Fold1 OOF block 1,True,last training label available 2022-02-28 03:00:00 + embargo 24 h <= first eval issue 2022-03-01 03:00:00
+10,Forward-only: Fold1 OOF block 2,True,last training label available 2022-05-11 18:00:00 + embargo 24 h <= first eval issue 2022-05-12 18:00:00
+10,Forward-only: Fold1 OOF block 3,True,last training label available 2022-07-23 09:00:00 + embargo 24 h <= first eval issue 2022-07-24 09:00:00
+10,Forward-only: Fold1 deep-learning early-stopping split,True,last training label available 2022-08-28 16:00:00 + embargo 24 h <= first eval issue 2022-08-29 16:00:00
+10,Forward-only: Fold2 outer train -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+10,Forward-only: Fold2 inner tuning fold 1,True,last training label available 2022-09-06 00:00:00 + embargo 24 h <= first eval issue 2022-09-07 00:00:00
+10,Forward-only: Fold2 inner tuning fold 2,True,last training label available 2022-11-05 00:00:00 + embargo 24 h <= first eval issue 2022-11-06 00:00:00
+10,Forward-only: Fold2 inner tuning fold 3,True,last training label available 2023-01-04 00:00:00 + embargo 24 h <= first eval issue 2023-01-05 00:00:00
+10,Forward-only: Fold2 OOF block 1,True,last training label available 2022-04-29 22:00:00 + embargo 24 h <= first eval issue 2022-04-30 22:00:00
+10,Forward-only: Fold2 OOF block 2,True,last training label available 2022-08-10 23:00:00 + embargo 24 h <= first eval issue 2022-08-11 23:00:00
+10,Forward-only: Fold2 OOF block 3,True,last training label available 2022-11-21 23:00:00 + embargo 24 h <= first eval issue 2022-11-22 23:00:00
+10,Forward-only: Fold2 deep-learning early-stopping split,True,last training label available 2023-01-12 11:00:00 + embargo 24 h <= first eval issue 2023-01-13 11:00:00
+10,Forward-only: Fold3 outer train -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+10,Forward-only: Fold3 inner tuning fold 1,True,last training label available 2023-02-05 00:00:00 + embargo 24 h <= first eval issue 2023-02-06 00:00:00
+10,Forward-only: Fold3 inner tuning fold 2,True,last training label available 2023-04-06 00:00:00 + embargo 24 h <= first eval issue 2023-04-07 00:00:00
+10,Forward-only: Fold3 inner tuning fold 3,True,last training label available 2023-06-05 00:00:00 + embargo 24 h <= first eval issue 2023-06-06 00:00:00
+10,Forward-only: Fold3 OOF block 1,True,last training label available 2022-06-29 17:00:00 + embargo 24 h <= first eval issue 2022-06-30 17:00:00
+10,Forward-only: Fold3 OOF block 2,True,last training label available 2022-11-10 03:00:00 + embargo 24 h <= first eval issue 2022-11-11 03:00:00
+10,Forward-only: Fold3 OOF block 3,True,last training label available 2023-03-23 14:00:00 + embargo 24 h <= first eval issue 2023-03-24 14:00:00
+10,Forward-only: Fold3 deep-learning early-stopping split,True,last training label available 2023-05-29 07:00:00 + embargo 24 h <= first eval issue 2023-05-30 07:00:00
+10,Forward-only: FinalHoldout inner tuning fold 1,True,last training label available 2023-07-08 00:00:00 + embargo 24 h <= first eval issue 2023-07-09 00:00:00
+10,Forward-only: FinalHoldout inner tuning fold 2,True,last training label available 2023-09-06 00:00:00 + embargo 24 h <= first eval issue 2023-09-07 00:00:00
+10,Forward-only: FinalHoldout inner tuning fold 3,True,last training label available 2023-11-05 00:00:00 + embargo 24 h <= first eval issue 2023-11-06 00:00:00
+10,Forward-only: FinalHoldout OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+10,Forward-only: FinalHoldout OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+10,Forward-only: FinalHoldout OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+10,Forward-only: FinalHoldout deep-learning early-stopping split,True,last training label available 2023-10-13 23:00:00 + embargo 24 h <= first eval issue 2023-10-14 23:00:00
+10,Outer test windows are consecutive and non-overlapping,True,
+10,Outer training windows expand,True,
+10,Last outer test window ends before the holdout,True,
+11,TCN is causal (outputs before a perturbed step are unchanged),True,backend: native causal dilated Conv1D residual TCN (keras-tcn import failed: ModuleNotFoundError: No module named 'tcn')
+13-14,Forward-only: Fold1/Optimised/BiLSTM OOF block 1,True,last training label available 2022-02-28 03:00:00 + embargo 24 h <= first eval issue 2022-03-01 03:00:00
+13,Forward-only: Fold1|Optimised|OOF block 1 early-stopping split,True,last training label available 2022-02-12 16:00:00 + embargo 24 h <= first eval issue 2022-02-13 16:00:00
+13-14,Forward-only: Fold1/Optimised/BiLSTM OOF block 2,True,last training label available 2022-05-11 18:00:00 + embargo 24 h <= first eval issue 2022-05-12 18:00:00
+13,Forward-only: Fold1|Optimised|OOF block 2 early-stopping split,True,last training label available 2022-04-19 01:00:00 + embargo 24 h <= first eval issue 2022-04-20 01:00:00
+13-14,Forward-only: Fold1/Optimised/BiLSTM OOF block 3,True,last training label available 2022-07-23 09:00:00 + embargo 24 h <= first eval issue 2022-07-24 09:00:00
+13,Forward-only: Fold1|Optimised|OOF block 3 early-stopping split,True,last training label available 2022-06-23 10:00:00 + embargo 24 h <= first eval issue 2022-06-24 10:00:00
+13,Forward-only: Fold1|Optimised|refit -> test early-stopping split,True,last training label available 2022-08-28 16:00:00 + embargo 24 h <= first eval issue 2022-08-29 16:00:00
+13-14,Forward-only: Fold1/Optimised/BiGRU OOF block 1,True,last training label available 2022-02-28 03:00:00 + embargo 24 h <= first eval issue 2022-03-01 03:00:00
+13,Forward-only: Fold1|Optimised|OOF block 1 early-stopping split,True,last training label available 2022-02-12 16:00:00 + embargo 24 h <= first eval issue 2022-02-13 16:00:00
+13-14,Forward-only: Fold1/Optimised/BiGRU OOF block 2,True,last training label available 2022-05-11 18:00:00 + embargo 24 h <= first eval issue 2022-05-12 18:00:00
+13,Forward-only: Fold1|Optimised|OOF block 2 early-stopping split,True,last training label available 2022-04-19 01:00:00 + embargo 24 h <= first eval issue 2022-04-20 01:00:00
+13-14,Forward-only: Fold1/Optimised/BiGRU OOF block 3,True,last training label available 2022-07-23 09:00:00 + embargo 24 h <= first eval issue 2022-07-24 09:00:00
+13,Forward-only: Fold1|Optimised|OOF block 3 early-stopping split,True,last training label available 2022-06-23 10:00:00 + embargo 24 h <= first eval issue 2022-06-24 10:00:00
+13,Forward-only: Fold1|Optimised|refit -> test early-stopping split,True,last training label available 2022-08-28 16:00:00 + embargo 24 h <= first eval issue 2022-08-29 16:00:00
+13-14,Forward-only: Fold1/Optimised/TCN OOF block 1,True,last training label available 2022-02-28 03:00:00 + embargo 24 h <= first eval issue 2022-03-01 03:00:00
+13,Forward-only: Fold1|Optimised|OOF block 1 early-stopping split,True,last training label available 2022-02-12 16:00:00 + embargo 24 h <= first eval issue 2022-02-13 16:00:00
+13-14,Forward-only: Fold1/Optimised/TCN OOF block 2,True,last training label available 2022-05-11 18:00:00 + embargo 24 h <= first eval issue 2022-05-12 18:00:00
+13,Forward-only: Fold1|Optimised|OOF block 2 early-stopping split,True,last training label available 2022-04-19 01:00:00 + embargo 24 h <= first eval issue 2022-04-20 01:00:00
+13-14,Forward-only: Fold1/Optimised/TCN OOF block 3,True,last training label available 2022-07-23 09:00:00 + embargo 24 h <= first eval issue 2022-07-24 09:00:00
+13,Forward-only: Fold1|Optimised|OOF block 3 early-stopping split,True,last training label available 2022-06-23 10:00:00 + embargo 24 h <= first eval issue 2022-06-24 10:00:00
+13,Forward-only: Fold1|Optimised|refit -> test early-stopping split,True,last training label available 2022-08-28 16:00:00 + embargo 24 h <= first eval issue 2022-08-29 16:00:00
+13-14,Forward-only: Fold1/Unoptimised/BiLSTM OOF block 1,True,last training label available 2022-02-28 03:00:00 + embargo 24 h <= first eval issue 2022-03-01 03:00:00
+13-14,Forward-only: Fold1/Unoptimised/BiLSTM OOF block 2,True,last training label available 2022-05-11 18:00:00 + embargo 24 h <= first eval issue 2022-05-12 18:00:00
+13-14,Forward-only: Fold1/Unoptimised/BiLSTM OOF block 3,True,last training label available 2022-07-23 09:00:00 + embargo 24 h <= first eval issue 2022-07-24 09:00:00
+13-14,Forward-only: Fold1/Unoptimised/BiGRU OOF block 1,True,last training label available 2022-02-28 03:00:00 + embargo 24 h <= first eval issue 2022-03-01 03:00:00
+13-14,Forward-only: Fold1/Unoptimised/BiGRU OOF block 2,True,last training label available 2022-05-11 18:00:00 + embargo 24 h <= first eval issue 2022-05-12 18:00:00
+13-14,Forward-only: Fold1/Unoptimised/BiGRU OOF block 3,True,last training label available 2022-07-23 09:00:00 + embargo 24 h <= first eval issue 2022-07-24 09:00:00
+13-14,Forward-only: Fold1/Unoptimised/TCN OOF block 1,True,last training label available 2022-02-28 03:00:00 + embargo 24 h <= first eval issue 2022-03-01 03:00:00
+13-14,Forward-only: Fold1/Unoptimised/TCN OOF block 2,True,last training label available 2022-05-11 18:00:00 + embargo 24 h <= first eval issue 2022-05-12 18:00:00
+13-14,Forward-only: Fold1/Unoptimised/TCN OOF block 3,True,last training label available 2022-07-23 09:00:00 + embargo 24 h <= first eval issue 2022-07-24 09:00:00
+13-14,Forward-only: Fold2/Optimised/BiLSTM OOF block 1,True,last training label available 2022-04-29 22:00:00 + embargo 24 h <= first eval issue 2022-04-30 22:00:00
+13,Forward-only: Fold2|Optimised|OOF block 1 early-stopping split,True,last training label available 2022-04-08 10:00:00 + embargo 24 h <= first eval issue 2022-04-09 10:00:00
+13-14,Forward-only: Fold2/Optimised/BiLSTM OOF block 2,True,last training label available 2022-08-10 23:00:00 + embargo 24 h <= first eval issue 2022-08-11 23:00:00
+13,Forward-only: Fold2|Optimised|OOF block 2 early-stopping split,True,last training label available 2022-07-10 03:00:00 + embargo 24 h <= first eval issue 2022-07-11 03:00:00
+13-14,Forward-only: Fold2/Optimised/BiLSTM OOF block 3,True,last training label available 2022-11-21 23:00:00 + embargo 24 h <= first eval issue 2022-11-22 23:00:00
+13,Forward-only: Fold2|Optimised|OOF block 3 early-stopping split,True,last training label available 2022-10-10 20:00:00 + embargo 24 h <= first eval issue 2022-10-11 20:00:00
+13,Forward-only: Fold2|Optimised|refit -> test early-stopping split,True,last training label available 2023-01-12 11:00:00 + embargo 24 h <= first eval issue 2023-01-13 11:00:00
+13-14,Forward-only: Fold2/Optimised/BiGRU OOF block 1,True,last training label available 2022-04-29 22:00:00 + embargo 24 h <= first eval issue 2022-04-30 22:00:00
+13,Forward-only: Fold2|Optimised|OOF block 1 early-stopping split,True,last training label available 2022-04-08 10:00:00 + embargo 24 h <= first eval issue 2022-04-09 10:00:00
+13-14,Forward-only: Fold2/Optimised/BiGRU OOF block 2,True,last training label available 2022-08-10 23:00:00 + embargo 24 h <= first eval issue 2022-08-11 23:00:00
+13,Forward-only: Fold2|Optimised|OOF block 2 early-stopping split,True,last training label available 2022-07-10 03:00:00 + embargo 24 h <= first eval issue 2022-07-11 03:00:00
+13-14,Forward-only: Fold2/Optimised/BiGRU OOF block 3,True,last training label available 2022-11-21 23:00:00 + embargo 24 h <= first eval issue 2022-11-22 23:00:00
+13,Forward-only: Fold2|Optimised|OOF block 3 early-stopping split,True,last training label available 2022-10-10 20:00:00 + embargo 24 h <= first eval issue 2022-10-11 20:00:00
+13,Forward-only: Fold2|Optimised|refit -> test early-stopping split,True,last training label available 2023-01-12 11:00:00 + embargo 24 h <= first eval issue 2023-01-13 11:00:00
+13-14,Forward-only: Fold2/Optimised/TCN OOF block 1,True,last training label available 2022-04-29 22:00:00 + embargo 24 h <= first eval issue 2022-04-30 22:00:00
+13,Forward-only: Fold2|Optimised|OOF block 1 early-stopping split,True,last training label available 2022-04-08 10:00:00 + embargo 24 h <= first eval issue 2022-04-09 10:00:00
+13-14,Forward-only: Fold2/Optimised/TCN OOF block 2,True,last training label available 2022-08-10 23:00:00 + embargo 24 h <= first eval issue 2022-08-11 23:00:00
+13,Forward-only: Fold2|Optimised|OOF block 2 early-stopping split,True,last training label available 2022-07-10 03:00:00 + embargo 24 h <= first eval issue 2022-07-11 03:00:00
+13-14,Forward-only: Fold2/Optimised/TCN OOF block 3,True,last training label available 2022-11-21 23:00:00 + embargo 24 h <= first eval issue 2022-11-22 23:00:00
+13,Forward-only: Fold2|Optimised|OOF block 3 early-stopping split,True,last training label available 2022-10-10 20:00:00 + embargo 24 h <= first eval issue 2022-10-11 20:00:00
+13,Forward-only: Fold2|Optimised|refit -> test early-stopping split,True,last training label available 2023-01-12 11:00:00 + embargo 24 h <= first eval issue 2023-01-13 11:00:00
+13-14,Forward-only: Fold2/Unoptimised/BiLSTM OOF block 1,True,last training label available 2022-04-29 22:00:00 + embargo 24 h <= first eval issue 2022-04-30 22:00:00
+13-14,Forward-only: Fold2/Unoptimised/BiLSTM OOF block 2,True,last training label available 2022-08-10 23:00:00 + embargo 24 h <= first eval issue 2022-08-11 23:00:00
+13-14,Forward-only: Fold2/Unoptimised/BiLSTM OOF block 3,True,last training label available 2022-11-21 23:00:00 + embargo 24 h <= first eval issue 2022-11-22 23:00:00
+13-14,Forward-only: Fold2/Unoptimised/BiGRU OOF block 1,True,last training label available 2022-04-29 22:00:00 + embargo 24 h <= first eval issue 2022-04-30 22:00:00
+13-14,Forward-only: Fold2/Unoptimised/BiGRU OOF block 2,True,last training label available 2022-08-10 23:00:00 + embargo 24 h <= first eval issue 2022-08-11 23:00:00
+13-14,Forward-only: Fold2/Unoptimised/BiGRU OOF block 3,True,last training label available 2022-11-21 23:00:00 + embargo 24 h <= first eval issue 2022-11-22 23:00:00
+13-14,Forward-only: Fold2/Unoptimised/TCN OOF block 1,True,last training label available 2022-04-29 22:00:00 + embargo 24 h <= first eval issue 2022-04-30 22:00:00
+13-14,Forward-only: Fold2/Unoptimised/TCN OOF block 2,True,last training label available 2022-08-10 23:00:00 + embargo 24 h <= first eval issue 2022-08-11 23:00:00
+13-14,Forward-only: Fold2/Unoptimised/TCN OOF block 3,True,last training label available 2022-11-21 23:00:00 + embargo 24 h <= first eval issue 2022-11-22 23:00:00
+13-14,Forward-only: Fold3/Optimised/BiLSTM OOF block 1,True,last training label available 2022-06-29 17:00:00 + embargo 24 h <= first eval issue 2022-06-30 17:00:00
+13,Forward-only: Fold3|Optimised|OOF block 1 early-stopping split,True,last training label available 2022-06-02 03:00:00 + embargo 24 h <= first eval issue 2022-06-03 03:00:00
+13-14,Forward-only: Fold3/Optimised/BiLSTM OOF block 2,True,last training label available 2022-11-10 03:00:00 + embargo 24 h <= first eval issue 2022-11-11 03:00:00
+13,Forward-only: Fold3|Optimised|OOF block 2 early-stopping split,True,last training label available 2022-09-30 04:00:00 + embargo 24 h <= first eval issue 2022-10-01 04:00:00
+13-14,Forward-only: Fold3/Optimised/BiLSTM OOF block 3,True,last training label available 2023-03-23 14:00:00 + embargo 24 h <= first eval issue 2023-03-24 14:00:00
+13,Forward-only: Fold3|Optimised|OOF block 3 early-stopping split,True,last training label available 2023-01-28 07:00:00 + embargo 24 h <= first eval issue 2023-01-29 07:00:00
+13,Forward-only: Fold3|Optimised|refit -> test early-stopping split,True,last training label available 2023-05-29 07:00:00 + embargo 24 h <= first eval issue 2023-05-30 07:00:00
+13-14,Forward-only: Fold3/Optimised/BiGRU OOF block 1,True,last training label available 2022-06-29 17:00:00 + embargo 24 h <= first eval issue 2022-06-30 17:00:00
+13,Forward-only: Fold3|Optimised|OOF block 1 early-stopping split,True,last training label available 2022-06-02 03:00:00 + embargo 24 h <= first eval issue 2022-06-03 03:00:00
+13-14,Forward-only: Fold3/Optimised/BiGRU OOF block 2,True,last training label available 2022-11-10 03:00:00 + embargo 24 h <= first eval issue 2022-11-11 03:00:00
+13,Forward-only: Fold3|Optimised|OOF block 2 early-stopping split,True,last training label available 2022-09-30 04:00:00 + embargo 24 h <= first eval issue 2022-10-01 04:00:00
+13-14,Forward-only: Fold3/Optimised/BiGRU OOF block 3,True,last training label available 2023-03-23 14:00:00 + embargo 24 h <= first eval issue 2023-03-24 14:00:00
+13,Forward-only: Fold3|Optimised|OOF block 3 early-stopping split,True,last training label available 2023-01-28 07:00:00 + embargo 24 h <= first eval issue 2023-01-29 07:00:00
+13,Forward-only: Fold3|Optimised|refit -> test early-stopping split,True,last training label available 2023-05-29 07:00:00 + embargo 24 h <= first eval issue 2023-05-30 07:00:00
+13-14,Forward-only: Fold3/Optimised/TCN OOF block 1,True,last training label available 2022-06-29 17:00:00 + embargo 24 h <= first eval issue 2022-06-30 17:00:00
+13,Forward-only: Fold3|Optimised|OOF block 1 early-stopping split,True,last training label available 2022-06-02 03:00:00 + embargo 24 h <= first eval issue 2022-06-03 03:00:00
+13-14,Forward-only: Fold3/Optimised/TCN OOF block 2,True,last training label available 2022-11-10 03:00:00 + embargo 24 h <= first eval issue 2022-11-11 03:00:00
+13,Forward-only: Fold3|Optimised|OOF block 2 early-stopping split,True,last training label available 2022-09-30 04:00:00 + embargo 24 h <= first eval issue 2022-10-01 04:00:00
+13-14,Forward-only: Fold3/Optimised/TCN OOF block 3,True,last training label available 2023-03-23 14:00:00 + embargo 24 h <= first eval issue 2023-03-24 14:00:00
+13,Forward-only: Fold3|Optimised|OOF block 3 early-stopping split,True,last training label available 2023-01-28 07:00:00 + embargo 24 h <= first eval issue 2023-01-29 07:00:00
+13,Forward-only: Fold3|Optimised|refit -> test early-stopping split,True,last training label available 2023-05-29 07:00:00 + embargo 24 h <= first eval issue 2023-05-30 07:00:00
+13-14,Forward-only: Fold3/Unoptimised/BiLSTM OOF block 1,True,last training label available 2022-06-29 17:00:00 + embargo 24 h <= first eval issue 2022-06-30 17:00:00
+13-14,Forward-only: Fold3/Unoptimised/BiLSTM OOF block 2,True,last training label available 2022-11-10 03:00:00 + embargo 24 h <= first eval issue 2022-11-11 03:00:00
+13-14,Forward-only: Fold3/Unoptimised/BiLSTM OOF block 3,True,last training label available 2023-03-23 14:00:00 + embargo 24 h <= first eval issue 2023-03-24 14:00:00
+13-14,Forward-only: Fold3/Unoptimised/BiGRU OOF block 1,True,last training label available 2022-06-29 17:00:00 + embargo 24 h <= first eval issue 2022-06-30 17:00:00
+13-14,Forward-only: Fold3/Unoptimised/BiGRU OOF block 2,True,last training label available 2022-11-10 03:00:00 + embargo 24 h <= first eval issue 2022-11-11 03:00:00
+13-14,Forward-only: Fold3/Unoptimised/BiGRU OOF block 3,True,last training label available 2023-03-23 14:00:00 + embargo 24 h <= first eval issue 2023-03-24 14:00:00
+13-14,Forward-only: Fold3/Unoptimised/TCN OOF block 1,True,last training label available 2022-06-29 17:00:00 + embargo 24 h <= first eval issue 2022-06-30 17:00:00
+13-14,Forward-only: Fold3/Unoptimised/TCN OOF block 2,True,last training label available 2022-11-10 03:00:00 + embargo 24 h <= first eval issue 2022-11-11 03:00:00
+13-14,Forward-only: Fold3/Unoptimised/TCN OOF block 3,True,last training label available 2023-03-23 14:00:00 + embargo 24 h <= first eval issue 2023-03-24 14:00:00
+13-14,Forward-only: Fold1/Optimised/XGBoost OOF block 1,True,last training label available 2022-02-28 03:00:00 + embargo 24 h <= first eval issue 2022-03-01 03:00:00
+13-14,Forward-only: Fold1/Optimised/XGBoost OOF block 2,True,last training label available 2022-05-11 18:00:00 + embargo 24 h <= first eval issue 2022-05-12 18:00:00
+13-14,Forward-only: Fold1/Optimised/XGBoost OOF block 3,True,last training label available 2022-07-23 09:00:00 + embargo 24 h <= first eval issue 2022-07-24 09:00:00
+13-14,Forward-only: Fold1/Optimised/LGBM OOF block 1,True,last training label available 2022-02-28 03:00:00 + embargo 24 h <= first eval issue 2022-03-01 03:00:00
+13-14,Forward-only: Fold1/Optimised/LGBM OOF block 2,True,last training label available 2022-05-11 18:00:00 + embargo 24 h <= first eval issue 2022-05-12 18:00:00
+13-14,Forward-only: Fold1/Optimised/LGBM OOF block 3,True,last training label available 2022-07-23 09:00:00 + embargo 24 h <= first eval issue 2022-07-24 09:00:00
+13-14,Forward-only: Fold1/Optimised/CatBoost OOF block 1,True,last training label available 2022-02-28 03:00:00 + embargo 24 h <= first eval issue 2022-03-01 03:00:00
+13-14,Forward-only: Fold1/Optimised/CatBoost OOF block 2,True,last training label available 2022-05-11 18:00:00 + embargo 24 h <= first eval issue 2022-05-12 18:00:00
+13-14,Forward-only: Fold1/Optimised/CatBoost OOF block 3,True,last training label available 2022-07-23 09:00:00 + embargo 24 h <= first eval issue 2022-07-24 09:00:00
+14,Fold1/Optimised: OOF rows = union of forward-only blocks (each once),True,
+14,Fold1/Optimised: no warm-up row has an OOF prediction,True,
+14,Fold1/Optimised: OOF rows lie inside the outer training partition,True,
+14,Fold1/Optimised: test predictions cover exactly the outer test window,True,
+13-14,Forward-only: Fold1/Unoptimised/XGBoost OOF block 1,True,last training label available 2022-02-28 03:00:00 + embargo 24 h <= first eval issue 2022-03-01 03:00:00
+13-14,Forward-only: Fold1/Unoptimised/XGBoost OOF block 2,True,last training label available 2022-05-11 18:00:00 + embargo 24 h <= first eval issue 2022-05-12 18:00:00
+13-14,Forward-only: Fold1/Unoptimised/XGBoost OOF block 3,True,last training label available 2022-07-23 09:00:00 + embargo 24 h <= first eval issue 2022-07-24 09:00:00
+13-14,Forward-only: Fold1/Unoptimised/LGBM OOF block 1,True,last training label available 2022-02-28 03:00:00 + embargo 24 h <= first eval issue 2022-03-01 03:00:00
+13-14,Forward-only: Fold1/Unoptimised/LGBM OOF block 2,True,last training label available 2022-05-11 18:00:00 + embargo 24 h <= first eval issue 2022-05-12 18:00:00
+13-14,Forward-only: Fold1/Unoptimised/LGBM OOF block 3,True,last training label available 2022-07-23 09:00:00 + embargo 24 h <= first eval issue 2022-07-24 09:00:00
+13-14,Forward-only: Fold1/Unoptimised/CatBoost OOF block 1,True,last training label available 2022-02-28 03:00:00 + embargo 24 h <= first eval issue 2022-03-01 03:00:00
+13-14,Forward-only: Fold1/Unoptimised/CatBoost OOF block 2,True,last training label available 2022-05-11 18:00:00 + embargo 24 h <= first eval issue 2022-05-12 18:00:00
+13-14,Forward-only: Fold1/Unoptimised/CatBoost OOF block 3,True,last training label available 2022-07-23 09:00:00 + embargo 24 h <= first eval issue 2022-07-24 09:00:00
+14,Fold1/Unoptimised: OOF rows = union of forward-only blocks (each once),True,
+14,Fold1/Unoptimised: no warm-up row has an OOF prediction,True,
+14,Fold1/Unoptimised: OOF rows lie inside the outer training partition,True,
+14,Fold1/Unoptimised: test predictions cover exactly the outer test window,True,
+13-14,Forward-only: Fold2/Optimised/XGBoost OOF block 1,True,last training label available 2022-04-29 22:00:00 + embargo 24 h <= first eval issue 2022-04-30 22:00:00
+13-14,Forward-only: Fold2/Optimised/XGBoost OOF block 2,True,last training label available 2022-08-10 23:00:00 + embargo 24 h <= first eval issue 2022-08-11 23:00:00
+13-14,Forward-only: Fold2/Optimised/XGBoost OOF block 3,True,last training label available 2022-11-21 23:00:00 + embargo 24 h <= first eval issue 2022-11-22 23:00:00
+13-14,Forward-only: Fold2/Optimised/LGBM OOF block 1,True,last training label available 2022-04-29 22:00:00 + embargo 24 h <= first eval issue 2022-04-30 22:00:00
+13-14,Forward-only: Fold2/Optimised/LGBM OOF block 2,True,last training label available 2022-08-10 23:00:00 + embargo 24 h <= first eval issue 2022-08-11 23:00:00
+13-14,Forward-only: Fold2/Optimised/LGBM OOF block 3,True,last training label available 2022-11-21 23:00:00 + embargo 24 h <= first eval issue 2022-11-22 23:00:00
+13-14,Forward-only: Fold2/Optimised/CatBoost OOF block 1,True,last training label available 2022-04-29 22:00:00 + embargo 24 h <= first eval issue 2022-04-30 22:00:00
+13-14,Forward-only: Fold2/Optimised/CatBoost OOF block 2,True,last training label available 2022-08-10 23:00:00 + embargo 24 h <= first eval issue 2022-08-11 23:00:00
+13-14,Forward-only: Fold2/Optimised/CatBoost OOF block 3,True,last training label available 2022-11-21 23:00:00 + embargo 24 h <= first eval issue 2022-11-22 23:00:00
+14,Fold2/Optimised: OOF rows = union of forward-only blocks (each once),True,
+14,Fold2/Optimised: no warm-up row has an OOF prediction,True,
+14,Fold2/Optimised: OOF rows lie inside the outer training partition,True,
+14,Fold2/Optimised: test predictions cover exactly the outer test window,True,
+13-14,Forward-only: Fold2/Unoptimised/XGBoost OOF block 1,True,last training label available 2022-04-29 22:00:00 + embargo 24 h <= first eval issue 2022-04-30 22:00:00
+13-14,Forward-only: Fold2/Unoptimised/XGBoost OOF block 2,True,last training label available 2022-08-10 23:00:00 + embargo 24 h <= first eval issue 2022-08-11 23:00:00
+13-14,Forward-only: Fold2/Unoptimised/XGBoost OOF block 3,True,last training label available 2022-11-21 23:00:00 + embargo 24 h <= first eval issue 2022-11-22 23:00:00
+13-14,Forward-only: Fold2/Unoptimised/LGBM OOF block 1,True,last training label available 2022-04-29 22:00:00 + embargo 24 h <= first eval issue 2022-04-30 22:00:00
+13-14,Forward-only: Fold2/Unoptimised/LGBM OOF block 2,True,last training label available 2022-08-10 23:00:00 + embargo 24 h <= first eval issue 2022-08-11 23:00:00
+13-14,Forward-only: Fold2/Unoptimised/LGBM OOF block 3,True,last training label available 2022-11-21 23:00:00 + embargo 24 h <= first eval issue 2022-11-22 23:00:00
+13-14,Forward-only: Fold2/Unoptimised/CatBoost OOF block 1,True,last training label available 2022-04-29 22:00:00 + embargo 24 h <= first eval issue 2022-04-30 22:00:00
+13-14,Forward-only: Fold2/Unoptimised/CatBoost OOF block 2,True,last training label available 2022-08-10 23:00:00 + embargo 24 h <= first eval issue 2022-08-11 23:00:00
+13-14,Forward-only: Fold2/Unoptimised/CatBoost OOF block 3,True,last training label available 2022-11-21 23:00:00 + embargo 24 h <= first eval issue 2022-11-22 23:00:00
+14,Fold2/Unoptimised: OOF rows = union of forward-only blocks (each once),True,
+14,Fold2/Unoptimised: no warm-up row has an OOF prediction,True,
+14,Fold2/Unoptimised: OOF rows lie inside the outer training partition,True,
+14,Fold2/Unoptimised: test predictions cover exactly the outer test window,True,
+13-14,Forward-only: Fold3/Optimised/XGBoost OOF block 1,True,last training label available 2022-06-29 17:00:00 + embargo 24 h <= first eval issue 2022-06-30 17:00:00
+13-14,Forward-only: Fold3/Optimised/XGBoost OOF block 2,True,last training label available 2022-11-10 03:00:00 + embargo 24 h <= first eval issue 2022-11-11 03:00:00
+13-14,Forward-only: Fold3/Optimised/XGBoost OOF block 3,True,last training label available 2023-03-23 14:00:00 + embargo 24 h <= first eval issue 2023-03-24 14:00:00
+13-14,Forward-only: Fold3/Optimised/LGBM OOF block 1,True,last training label available 2022-06-29 17:00:00 + embargo 24 h <= first eval issue 2022-06-30 17:00:00
+13-14,Forward-only: Fold3/Optimised/LGBM OOF block 2,True,last training label available 2022-11-10 03:00:00 + embargo 24 h <= first eval issue 2022-11-11 03:00:00
+13-14,Forward-only: Fold3/Optimised/LGBM OOF block 3,True,last training label available 2023-03-23 14:00:00 + embargo 24 h <= first eval issue 2023-03-24 14:00:00
+13-14,Forward-only: Fold3/Optimised/CatBoost OOF block 1,True,last training label available 2022-06-29 17:00:00 + embargo 24 h <= first eval issue 2022-06-30 17:00:00
+13-14,Forward-only: Fold3/Optimised/CatBoost OOF block 2,True,last training label available 2022-11-10 03:00:00 + embargo 24 h <= first eval issue 2022-11-11 03:00:00
+13-14,Forward-only: Fold3/Optimised/CatBoost OOF block 3,True,last training label available 2023-03-23 14:00:00 + embargo 24 h <= first eval issue 2023-03-24 14:00:00
+14,Fold3/Optimised: OOF rows = union of forward-only blocks (each once),True,
+14,Fold3/Optimised: no warm-up row has an OOF prediction,True,
+14,Fold3/Optimised: OOF rows lie inside the outer training partition,True,
+14,Fold3/Optimised: test predictions cover exactly the outer test window,True,
+13-14,Forward-only: Fold3/Unoptimised/XGBoost OOF block 1,True,last training label available 2022-06-29 17:00:00 + embargo 24 h <= first eval issue 2022-06-30 17:00:00
+13-14,Forward-only: Fold3/Unoptimised/XGBoost OOF block 2,True,last training label available 2022-11-10 03:00:00 + embargo 24 h <= first eval issue 2022-11-11 03:00:00
+13-14,Forward-only: Fold3/Unoptimised/XGBoost OOF block 3,True,last training label available 2023-03-23 14:00:00 + embargo 24 h <= first eval issue 2023-03-24 14:00:00
+13-14,Forward-only: Fold3/Unoptimised/LGBM OOF block 1,True,last training label available 2022-06-29 17:00:00 + embargo 24 h <= first eval issue 2022-06-30 17:00:00
+13-14,Forward-only: Fold3/Unoptimised/LGBM OOF block 2,True,last training label available 2022-11-10 03:00:00 + embargo 24 h <= first eval issue 2022-11-11 03:00:00
+13-14,Forward-only: Fold3/Unoptimised/LGBM OOF block 3,True,last training label available 2023-03-23 14:00:00 + embargo 24 h <= first eval issue 2023-03-24 14:00:00
+13-14,Forward-only: Fold3/Unoptimised/CatBoost OOF block 1,True,last training label available 2022-06-29 17:00:00 + embargo 24 h <= first eval issue 2022-06-30 17:00:00
+13-14,Forward-only: Fold3/Unoptimised/CatBoost OOF block 2,True,last training label available 2022-11-10 03:00:00 + embargo 24 h <= first eval issue 2022-11-11 03:00:00
+13-14,Forward-only: Fold3/Unoptimised/CatBoost OOF block 3,True,last training label available 2023-03-23 14:00:00 + embargo 24 h <= first eval issue 2023-03-24 14:00:00
+14,Fold3/Unoptimised: OOF rows = union of forward-only blocks (each once),True,
+14,Fold3/Unoptimised: no warm-up row has an OOF prediction,True,
+14,Fold3/Unoptimised: OOF rows lie inside the outer training partition,True,
+14,Fold3/Unoptimised: test predictions cover exactly the outer test window,True,
+15,Fold1/Optimised/DL_XGB: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold1/Optimised/DL_XGB meta-train (OOF rows) -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+15,Forward-only: Fold1/DL_XGB meta inner fold 1,True,last training label available 2022-05-26 09:00:00 + embargo 24 h <= first eval issue 2022-05-27 09:00:00
+15,Forward-only: Fold1/DL_XGB meta inner fold 2,True,last training label available 2022-07-08 22:00:00 + embargo 24 h <= first eval issue 2022-07-09 22:00:00
+15,Forward-only: Fold1/DL_XGB meta inner fold 3,True,last training label available 2022-08-21 11:00:00 + embargo 24 h <= first eval issue 2022-08-22 11:00:00
+15,Fold1/Optimised/DL_LGBM: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold1/Optimised/DL_LGBM meta-train (OOF rows) -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+15,Forward-only: Fold1/DL_LGBM meta inner fold 1,True,last training label available 2022-05-26 09:00:00 + embargo 24 h <= first eval issue 2022-05-27 09:00:00
+15,Forward-only: Fold1/DL_LGBM meta inner fold 2,True,last training label available 2022-07-08 22:00:00 + embargo 24 h <= first eval issue 2022-07-09 22:00:00
+15,Forward-only: Fold1/DL_LGBM meta inner fold 3,True,last training label available 2022-08-21 11:00:00 + embargo 24 h <= first eval issue 2022-08-22 11:00:00
+15,Fold1/Optimised/DL_CatBoost: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold1/Optimised/DL_CatBoost meta-train (OOF rows) -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+15,Forward-only: Fold1/DL_CatBoost meta inner fold 1,True,last training label available 2022-05-26 09:00:00 + embargo 24 h <= first eval issue 2022-05-27 09:00:00
+15,Forward-only: Fold1/DL_CatBoost meta inner fold 2,True,last training label available 2022-07-08 22:00:00 + embargo 24 h <= first eval issue 2022-07-09 22:00:00
+15,Forward-only: Fold1/DL_CatBoost meta inner fold 3,True,last training label available 2022-08-21 11:00:00 + embargo 24 h <= first eval issue 2022-08-22 11:00:00
+15,Fold1/Optimised/Mix_RF: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold1/Optimised/Mix_RF meta-train (OOF rows) -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+15,Forward-only: Fold1/Mix_RF meta inner fold 1,True,last training label available 2022-05-26 09:00:00 + embargo 24 h <= first eval issue 2022-05-27 09:00:00
+15,Forward-only: Fold1/Mix_RF meta inner fold 2,True,last training label available 2022-07-08 22:00:00 + embargo 24 h <= first eval issue 2022-07-09 22:00:00
+15,Forward-only: Fold1/Mix_RF meta inner fold 3,True,last training label available 2022-08-21 11:00:00 + embargo 24 h <= first eval issue 2022-08-22 11:00:00
+15,Fold1/Optimised/Mix_ET: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold1/Optimised/Mix_ET meta-train (OOF rows) -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+15,Forward-only: Fold1/Mix_ET meta inner fold 1,True,last training label available 2022-05-26 09:00:00 + embargo 24 h <= first eval issue 2022-05-27 09:00:00
+15,Forward-only: Fold1/Mix_ET meta inner fold 2,True,last training label available 2022-07-08 22:00:00 + embargo 24 h <= first eval issue 2022-07-09 22:00:00
+15,Forward-only: Fold1/Mix_ET meta inner fold 3,True,last training label available 2022-08-21 11:00:00 + embargo 24 h <= first eval issue 2022-08-22 11:00:00
+15,Fold1/Unoptimised/DL_XGB: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold1/Unoptimised/DL_XGB meta-train (OOF rows) -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+15,Fold1/Unoptimised/DL_LGBM: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold1/Unoptimised/DL_LGBM meta-train (OOF rows) -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+15,Fold1/Unoptimised/DL_CatBoost: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold1/Unoptimised/DL_CatBoost meta-train (OOF rows) -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+15,Fold1/Unoptimised/Mix_RF: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold1/Unoptimised/Mix_RF meta-train (OOF rows) -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+15,Fold1/Unoptimised/Mix_ET: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold1/Unoptimised/Mix_ET meta-train (OOF rows) -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+15,Fold2/Optimised/DL_XGB: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold2/Optimised/DL_XGB meta-train (OOF rows) -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+15,Forward-only: Fold2/DL_XGB meta inner fold 1,True,last training label available 2022-08-31 15:00:00 + embargo 24 h <= first eval issue 2022-09-01 15:00:00
+15,Forward-only: Fold2/DL_XGB meta inner fold 2,True,last training label available 2022-11-01 10:00:00 + embargo 24 h <= first eval issue 2022-11-02 10:00:00
+15,Forward-only: Fold2/DL_XGB meta inner fold 3,True,last training label available 2023-01-02 05:00:00 + embargo 24 h <= first eval issue 2023-01-03 05:00:00
+15,Fold2/Optimised/DL_LGBM: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold2/Optimised/DL_LGBM meta-train (OOF rows) -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+15,Forward-only: Fold2/DL_LGBM meta inner fold 1,True,last training label available 2022-08-31 15:00:00 + embargo 24 h <= first eval issue 2022-09-01 15:00:00
+15,Forward-only: Fold2/DL_LGBM meta inner fold 2,True,last training label available 2022-11-01 10:00:00 + embargo 24 h <= first eval issue 2022-11-02 10:00:00
+15,Forward-only: Fold2/DL_LGBM meta inner fold 3,True,last training label available 2023-01-02 05:00:00 + embargo 24 h <= first eval issue 2023-01-03 05:00:00
+15,Fold2/Optimised/DL_CatBoost: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold2/Optimised/DL_CatBoost meta-train (OOF rows) -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+15,Forward-only: Fold2/DL_CatBoost meta inner fold 1,True,last training label available 2022-08-31 15:00:00 + embargo 24 h <= first eval issue 2022-09-01 15:00:00
+15,Forward-only: Fold2/DL_CatBoost meta inner fold 2,True,last training label available 2022-11-01 10:00:00 + embargo 24 h <= first eval issue 2022-11-02 10:00:00
+15,Forward-only: Fold2/DL_CatBoost meta inner fold 3,True,last training label available 2023-01-02 05:00:00 + embargo 24 h <= first eval issue 2023-01-03 05:00:00
+15,Fold2/Optimised/Mix_RF: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold2/Optimised/Mix_RF meta-train (OOF rows) -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+15,Forward-only: Fold2/Mix_RF meta inner fold 1,True,last training label available 2022-08-31 15:00:00 + embargo 24 h <= first eval issue 2022-09-01 15:00:00
+15,Forward-only: Fold2/Mix_RF meta inner fold 2,True,last training label available 2022-11-01 10:00:00 + embargo 24 h <= first eval issue 2022-11-02 10:00:00
+15,Forward-only: Fold2/Mix_RF meta inner fold 3,True,last training label available 2023-01-02 05:00:00 + embargo 24 h <= first eval issue 2023-01-03 05:00:00
+15,Fold2/Optimised/Mix_ET: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold2/Optimised/Mix_ET meta-train (OOF rows) -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+15,Forward-only: Fold2/Mix_ET meta inner fold 1,True,last training label available 2022-08-31 15:00:00 + embargo 24 h <= first eval issue 2022-09-01 15:00:00
+15,Forward-only: Fold2/Mix_ET meta inner fold 2,True,last training label available 2022-11-01 10:00:00 + embargo 24 h <= first eval issue 2022-11-02 10:00:00
+15,Forward-only: Fold2/Mix_ET meta inner fold 3,True,last training label available 2023-01-02 05:00:00 + embargo 24 h <= first eval issue 2023-01-03 05:00:00
+15,Fold2/Unoptimised/DL_XGB: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold2/Unoptimised/DL_XGB meta-train (OOF rows) -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+15,Fold2/Unoptimised/DL_LGBM: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold2/Unoptimised/DL_LGBM meta-train (OOF rows) -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+15,Fold2/Unoptimised/DL_CatBoost: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold2/Unoptimised/DL_CatBoost meta-train (OOF rows) -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+15,Fold2/Unoptimised/Mix_RF: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold2/Unoptimised/Mix_RF meta-train (OOF rows) -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+15,Fold2/Unoptimised/Mix_ET: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold2/Unoptimised/Mix_ET meta-train (OOF rows) -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+15,Fold3/Optimised/DL_XGB: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold3/Optimised/DL_XGB meta-train (OOF rows) -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+15,Forward-only: Fold3/DL_XGB meta inner fold 1,True,last training label available 2022-12-06 21:00:00 + embargo 24 h <= first eval issue 2022-12-07 21:00:00
+15,Forward-only: Fold3/DL_XGB meta inner fold 2,True,last training label available 2023-02-24 22:00:00 + embargo 24 h <= first eval issue 2023-02-25 22:00:00
+15,Forward-only: Fold3/DL_XGB meta inner fold 3,True,last training label available 2023-05-15 23:00:00 + embargo 24 h <= first eval issue 2023-05-16 23:00:00
+15,Fold3/Optimised/DL_LGBM: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold3/Optimised/DL_LGBM meta-train (OOF rows) -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+15,Forward-only: Fold3/DL_LGBM meta inner fold 1,True,last training label available 2022-12-06 21:00:00 + embargo 24 h <= first eval issue 2022-12-07 21:00:00
+15,Forward-only: Fold3/DL_LGBM meta inner fold 2,True,last training label available 2023-02-24 22:00:00 + embargo 24 h <= first eval issue 2023-02-25 22:00:00
+15,Forward-only: Fold3/DL_LGBM meta inner fold 3,True,last training label available 2023-05-15 23:00:00 + embargo 24 h <= first eval issue 2023-05-16 23:00:00
+15,Fold3/Optimised/DL_CatBoost: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold3/Optimised/DL_CatBoost meta-train (OOF rows) -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+15,Forward-only: Fold3/DL_CatBoost meta inner fold 1,True,last training label available 2022-12-06 21:00:00 + embargo 24 h <= first eval issue 2022-12-07 21:00:00
+15,Forward-only: Fold3/DL_CatBoost meta inner fold 2,True,last training label available 2023-02-24 22:00:00 + embargo 24 h <= first eval issue 2023-02-25 22:00:00
+15,Forward-only: Fold3/DL_CatBoost meta inner fold 3,True,last training label available 2023-05-15 23:00:00 + embargo 24 h <= first eval issue 2023-05-16 23:00:00
+15,Fold3/Optimised/Mix_RF: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold3/Optimised/Mix_RF meta-train (OOF rows) -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+15,Forward-only: Fold3/Mix_RF meta inner fold 1,True,last training label available 2022-12-06 21:00:00 + embargo 24 h <= first eval issue 2022-12-07 21:00:00
+15,Forward-only: Fold3/Mix_RF meta inner fold 2,True,last training label available 2023-02-24 22:00:00 + embargo 24 h <= first eval issue 2023-02-25 22:00:00
+15,Forward-only: Fold3/Mix_RF meta inner fold 3,True,last training label available 2023-05-15 23:00:00 + embargo 24 h <= first eval issue 2023-05-16 23:00:00
+15,Fold3/Optimised/Mix_ET: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold3/Optimised/Mix_ET meta-train (OOF rows) -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+15,Forward-only: Fold3/Mix_ET meta inner fold 1,True,last training label available 2022-12-06 21:00:00 + embargo 24 h <= first eval issue 2022-12-07 21:00:00
+15,Forward-only: Fold3/Mix_ET meta inner fold 2,True,last training label available 2023-02-24 22:00:00 + embargo 24 h <= first eval issue 2023-02-25 22:00:00
+15,Forward-only: Fold3/Mix_ET meta inner fold 3,True,last training label available 2023-05-15 23:00:00 + embargo 24 h <= first eval issue 2023-05-16 23:00:00
+15,Fold3/Unoptimised/DL_XGB: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold3/Unoptimised/DL_XGB meta-train (OOF rows) -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+15,Fold3/Unoptimised/DL_LGBM: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold3/Unoptimised/DL_LGBM meta-train (OOF rows) -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+15,Fold3/Unoptimised/DL_CatBoost: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold3/Unoptimised/DL_CatBoost meta-train (OOF rows) -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+15,Fold3/Unoptimised/Mix_RF: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold3/Unoptimised/Mix_RF meta-train (OOF rows) -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+15,Fold3/Unoptimised/Mix_ET: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold3/Unoptimised/Mix_ET meta-train (OOF rows) -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+15,All five stacks predict identical timestamps in every fold and version,True,
+15,Fold1/Optimised/DL_XGB: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold1/Optimised/DL_XGB meta-train (OOF rows) -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+15,Fold1/Optimised/DL_LGBM: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold1/Optimised/DL_LGBM meta-train (OOF rows) -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+15,Fold1/Optimised/DL_CatBoost: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold1/Optimised/DL_CatBoost meta-train (OOF rows) -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+15,Fold1/Optimised/Mix_RF: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold1/Optimised/Mix_RF meta-train (OOF rows) -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+15,Fold1/Optimised/Mix_ET: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold1/Optimised/Mix_ET meta-train (OOF rows) -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+15,Fold1/Unoptimised/DL_XGB: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold1/Unoptimised/DL_XGB meta-train (OOF rows) -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+15,Fold1/Unoptimised/DL_LGBM: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold1/Unoptimised/DL_LGBM meta-train (OOF rows) -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+15,Fold1/Unoptimised/DL_CatBoost: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold1/Unoptimised/DL_CatBoost meta-train (OOF rows) -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+15,Fold1/Unoptimised/Mix_RF: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold1/Unoptimised/Mix_RF meta-train (OOF rows) -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+15,Fold1/Unoptimised/Mix_ET: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold1/Unoptimised/Mix_ET meta-train (OOF rows) -> test,True,last training label available 2022-10-05 00:00:00 + embargo 24 h <= first eval issue 2022-10-06 00:00:00
+15,Fold2/Optimised/DL_XGB: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold2/Optimised/DL_XGB meta-train (OOF rows) -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+15,Fold2/Optimised/DL_LGBM: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold2/Optimised/DL_LGBM meta-train (OOF rows) -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+15,Fold2/Optimised/DL_CatBoost: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold2/Optimised/DL_CatBoost meta-train (OOF rows) -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+15,Fold2/Optimised/Mix_RF: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold2/Optimised/Mix_RF meta-train (OOF rows) -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+15,Fold2/Optimised/Mix_ET: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold2/Optimised/Mix_ET meta-train (OOF rows) -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+15,Fold2/Unoptimised/DL_XGB: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold2/Unoptimised/DL_XGB meta-train (OOF rows) -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+15,Fold2/Unoptimised/DL_LGBM: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold2/Unoptimised/DL_LGBM meta-train (OOF rows) -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+15,Fold2/Unoptimised/DL_CatBoost: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold2/Unoptimised/DL_CatBoost meta-train (OOF rows) -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+15,Fold2/Unoptimised/Mix_RF: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold2/Unoptimised/Mix_RF meta-train (OOF rows) -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+15,Fold2/Unoptimised/Mix_ET: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold2/Unoptimised/Mix_ET meta-train (OOF rows) -> test,True,last training label available 2023-03-06 00:00:00 + embargo 24 h <= first eval issue 2023-03-07 00:00:00
+15,Fold3/Optimised/DL_XGB: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold3/Optimised/DL_XGB meta-train (OOF rows) -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+15,Fold3/Optimised/DL_LGBM: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold3/Optimised/DL_LGBM meta-train (OOF rows) -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+15,Fold3/Optimised/DL_CatBoost: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold3/Optimised/DL_CatBoost meta-train (OOF rows) -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+15,Fold3/Optimised/Mix_RF: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold3/Optimised/Mix_RF meta-train (OOF rows) -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+15,Fold3/Optimised/Mix_ET: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold3/Optimised/Mix_ET meta-train (OOF rows) -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+15,Fold3/Unoptimised/DL_XGB: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold3/Unoptimised/DL_XGB meta-train (OOF rows) -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+15,Fold3/Unoptimised/DL_LGBM: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold3/Unoptimised/DL_LGBM meta-train (OOF rows) -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+15,Fold3/Unoptimised/DL_CatBoost: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold3/Unoptimised/DL_CatBoost meta-train (OOF rows) -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+15,Fold3/Unoptimised/Mix_RF: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold3/Unoptimised/Mix_RF meta-train (OOF rows) -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+15,Fold3/Unoptimised/Mix_ET: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: Fold3/Unoptimised/Mix_ET meta-train (OOF rows) -> test,True,last training label available 2023-08-05 00:00:00 + embargo 24 h <= first eval issue 2023-08-06 00:00:00
+15,All five stacks predict identical timestamps in every fold and version,True,
+16,Model selected while the final holdout was still locked,True,Mix_ET
+17,Every model and baseline is evaluated on identical outer test hours,True,
+18,Forward-only: final development training -> holdout,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+13-14,Forward-only: FinalHoldout/Optimised/BiLSTM OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 1 early-stopping split,True,last training label available 2022-07-27 05:00:00 + embargo 24 h <= first eval issue 2022-07-28 05:00:00
+13-14,Forward-only: FinalHoldout/Optimised/BiLSTM OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 2 early-stopping split,True,last training label available 2022-12-21 20:00:00 + embargo 24 h <= first eval issue 2022-12-22 20:00:00
+13-14,Forward-only: FinalHoldout/Optimised/BiLSTM OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 3 early-stopping split,True,last training label available 2023-05-18 10:00:00 + embargo 24 h <= first eval issue 2023-05-19 10:00:00
+13,Forward-only: FinalHoldout|Optimised|refit -> test early-stopping split,True,last training label available 2023-10-13 23:00:00 + embargo 24 h <= first eval issue 2023-10-14 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/BiGRU OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 1 early-stopping split,True,last training label available 2022-07-27 05:00:00 + embargo 24 h <= first eval issue 2022-07-28 05:00:00
+13-14,Forward-only: FinalHoldout/Optimised/BiGRU OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 2 early-stopping split,True,last training label available 2022-12-21 20:00:00 + embargo 24 h <= first eval issue 2022-12-22 20:00:00
+13-14,Forward-only: FinalHoldout/Optimised/BiGRU OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 3 early-stopping split,True,last training label available 2023-05-18 10:00:00 + embargo 24 h <= first eval issue 2023-05-19 10:00:00
+13,Forward-only: FinalHoldout|Optimised|refit -> test early-stopping split,True,last training label available 2023-10-13 23:00:00 + embargo 24 h <= first eval issue 2023-10-14 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/TCN OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 1 early-stopping split,True,last training label available 2022-07-27 05:00:00 + embargo 24 h <= first eval issue 2022-07-28 05:00:00
+13-14,Forward-only: FinalHoldout/Optimised/TCN OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 2 early-stopping split,True,last training label available 2022-12-21 20:00:00 + embargo 24 h <= first eval issue 2022-12-22 20:00:00
+13-14,Forward-only: FinalHoldout/Optimised/TCN OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 3 early-stopping split,True,last training label available 2023-05-18 10:00:00 + embargo 24 h <= first eval issue 2023-05-19 10:00:00
+13,Forward-only: FinalHoldout|Optimised|refit -> test early-stopping split,True,last training label available 2023-10-13 23:00:00 + embargo 24 h <= first eval issue 2023-10-14 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/XGBoost OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13-14,Forward-only: FinalHoldout/Optimised/XGBoost OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/XGBoost OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/LGBM OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13-14,Forward-only: FinalHoldout/Optimised/LGBM OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/LGBM OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/CatBoost OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13-14,Forward-only: FinalHoldout/Optimised/CatBoost OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/CatBoost OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+18,FinalHoldout/Optimised: OOF rows = union of forward-only blocks (each once),True,
+18,FinalHoldout/Optimised: no warm-up row has an OOF prediction,True,
+18,FinalHoldout/Optimised: OOF rows lie inside the outer training partition,True,
+18,FinalHoldout/Optimised: test predictions cover exactly the outer test window,True,
+15,FinalHoldout/Optimised/DL_XGB: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: FinalHoldout/Optimised/DL_XGB meta-train (OOF rows) -> test,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+15,Forward-only: FinalHoldout/DL_XGB meta inner fold 1,True,last training label available 2023-03-14 21:00:00 + embargo 24 h <= first eval issue 2023-03-15 21:00:00
+15,Forward-only: FinalHoldout/DL_XGB meta inner fold 2,True,last training label available 2023-06-21 06:00:00 + embargo 24 h <= first eval issue 2023-06-22 06:00:00
+15,Forward-only: FinalHoldout/DL_XGB meta inner fold 3,True,last training label available 2023-09-27 15:00:00 + embargo 24 h <= first eval issue 2023-09-28 15:00:00
+15,FinalHoldout/Optimised/DL_LGBM: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: FinalHoldout/Optimised/DL_LGBM meta-train (OOF rows) -> test,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+15,Forward-only: FinalHoldout/DL_LGBM meta inner fold 1,True,last training label available 2023-03-14 21:00:00 + embargo 24 h <= first eval issue 2023-03-15 21:00:00
+15,Forward-only: FinalHoldout/DL_LGBM meta inner fold 2,True,last training label available 2023-06-21 06:00:00 + embargo 24 h <= first eval issue 2023-06-22 06:00:00
+15,Forward-only: FinalHoldout/DL_LGBM meta inner fold 3,True,last training label available 2023-09-27 15:00:00 + embargo 24 h <= first eval issue 2023-09-28 15:00:00
+15,FinalHoldout/Optimised/DL_CatBoost: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: FinalHoldout/Optimised/DL_CatBoost meta-train (OOF rows) -> test,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+15,Forward-only: FinalHoldout/DL_CatBoost meta inner fold 1,True,last training label available 2023-03-14 21:00:00 + embargo 24 h <= first eval issue 2023-03-15 21:00:00
+15,Forward-only: FinalHoldout/DL_CatBoost meta inner fold 2,True,last training label available 2023-06-21 06:00:00 + embargo 24 h <= first eval issue 2023-06-22 06:00:00
+15,Forward-only: FinalHoldout/DL_CatBoost meta inner fold 3,True,last training label available 2023-09-27 15:00:00 + embargo 24 h <= first eval issue 2023-09-28 15:00:00
+15,FinalHoldout/Optimised/Mix_RF: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: FinalHoldout/Optimised/Mix_RF meta-train (OOF rows) -> test,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+15,Forward-only: FinalHoldout/Mix_RF meta inner fold 1,True,last training label available 2023-03-14 21:00:00 + embargo 24 h <= first eval issue 2023-03-15 21:00:00
+15,Forward-only: FinalHoldout/Mix_RF meta inner fold 2,True,last training label available 2023-06-21 06:00:00 + embargo 24 h <= first eval issue 2023-06-22 06:00:00
+15,Forward-only: FinalHoldout/Mix_RF meta inner fold 3,True,last training label available 2023-09-27 15:00:00 + embargo 24 h <= first eval issue 2023-09-28 15:00:00
+15,FinalHoldout/Optimised/Mix_ET: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: FinalHoldout/Optimised/Mix_ET meta-train (OOF rows) -> test,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+15,Forward-only: FinalHoldout/Mix_ET meta inner fold 1,True,last training label available 2023-03-14 21:00:00 + embargo 24 h <= first eval issue 2023-03-15 21:00:00
+15,Forward-only: FinalHoldout/Mix_ET meta inner fold 2,True,last training label available 2023-06-21 06:00:00 + embargo 24 h <= first eval issue 2023-06-22 06:00:00
+15,Forward-only: FinalHoldout/Mix_ET meta inner fold 3,True,last training label available 2023-09-27 15:00:00 + embargo 24 h <= first eval issue 2023-09-28 15:00:00
+13-14,Forward-only: FinalHoldout/Unoptimised/BiLSTM OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13-14,Forward-only: FinalHoldout/Unoptimised/BiLSTM OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13-14,Forward-only: FinalHoldout/Unoptimised/BiLSTM OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+13-14,Forward-only: FinalHoldout/Unoptimised/BiGRU OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13-14,Forward-only: FinalHoldout/Unoptimised/BiGRU OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13-14,Forward-only: FinalHoldout/Unoptimised/BiGRU OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+13-14,Forward-only: FinalHoldout/Unoptimised/TCN OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13-14,Forward-only: FinalHoldout/Unoptimised/TCN OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13-14,Forward-only: FinalHoldout/Unoptimised/TCN OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+13-14,Forward-only: FinalHoldout/Unoptimised/XGBoost OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13-14,Forward-only: FinalHoldout/Unoptimised/XGBoost OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13-14,Forward-only: FinalHoldout/Unoptimised/XGBoost OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+13-14,Forward-only: FinalHoldout/Unoptimised/LGBM OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13-14,Forward-only: FinalHoldout/Unoptimised/LGBM OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13-14,Forward-only: FinalHoldout/Unoptimised/LGBM OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+13-14,Forward-only: FinalHoldout/Unoptimised/CatBoost OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13-14,Forward-only: FinalHoldout/Unoptimised/CatBoost OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13-14,Forward-only: FinalHoldout/Unoptimised/CatBoost OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+18,FinalHoldout/Unoptimised: OOF rows = union of forward-only blocks (each once),True,
+18,FinalHoldout/Unoptimised: no warm-up row has an OOF prediction,True,
+18,FinalHoldout/Unoptimised: OOF rows lie inside the outer training partition,True,
+18,FinalHoldout/Unoptimised: test predictions cover exactly the outer test window,True,
+15,FinalHoldout/Unoptimised/DL_XGB: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: FinalHoldout/Unoptimised/DL_XGB meta-train (OOF rows) -> test,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+15,FinalHoldout/Unoptimised/DL_LGBM: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: FinalHoldout/Unoptimised/DL_LGBM meta-train (OOF rows) -> test,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+15,FinalHoldout/Unoptimised/DL_CatBoost: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: FinalHoldout/Unoptimised/DL_CatBoost meta-train (OOF rows) -> test,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+15,FinalHoldout/Unoptimised/Mix_RF: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: FinalHoldout/Unoptimised/Mix_RF meta-train (OOF rows) -> test,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+15,FinalHoldout/Unoptimised/Mix_ET: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: FinalHoldout/Unoptimised/Mix_ET meta-train (OOF rows) -> test,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+13-14,Forward-only: FinalHoldout/Optimised/BiLSTM OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 1 early-stopping split,True,last training label available 2022-07-27 05:00:00 + embargo 24 h <= first eval issue 2022-07-28 05:00:00
+13-14,Forward-only: FinalHoldout/Optimised/BiLSTM OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 2 early-stopping split,True,last training label available 2022-12-21 20:00:00 + embargo 24 h <= first eval issue 2022-12-22 20:00:00
+13-14,Forward-only: FinalHoldout/Optimised/BiLSTM OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 3 early-stopping split,True,last training label available 2023-05-18 10:00:00 + embargo 24 h <= first eval issue 2023-05-19 10:00:00
+13,Forward-only: FinalHoldout|Optimised|refit -> test early-stopping split,True,last training label available 2023-10-13 23:00:00 + embargo 24 h <= first eval issue 2023-10-14 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/BiGRU OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 1 early-stopping split,True,last training label available 2022-07-27 05:00:00 + embargo 24 h <= first eval issue 2022-07-28 05:00:00
+13-14,Forward-only: FinalHoldout/Optimised/BiGRU OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 2 early-stopping split,True,last training label available 2022-12-21 20:00:00 + embargo 24 h <= first eval issue 2022-12-22 20:00:00
+13-14,Forward-only: FinalHoldout/Optimised/BiGRU OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 3 early-stopping split,True,last training label available 2023-05-18 10:00:00 + embargo 24 h <= first eval issue 2023-05-19 10:00:00
+13,Forward-only: FinalHoldout|Optimised|refit -> test early-stopping split,True,last training label available 2023-10-13 23:00:00 + embargo 24 h <= first eval issue 2023-10-14 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/TCN OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 1 early-stopping split,True,last training label available 2022-07-27 05:00:00 + embargo 24 h <= first eval issue 2022-07-28 05:00:00
+13-14,Forward-only: FinalHoldout/Optimised/TCN OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 2 early-stopping split,True,last training label available 2022-12-21 20:00:00 + embargo 24 h <= first eval issue 2022-12-22 20:00:00
+13-14,Forward-only: FinalHoldout/Optimised/TCN OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 3 early-stopping split,True,last training label available 2023-05-18 10:00:00 + embargo 24 h <= first eval issue 2023-05-19 10:00:00
+13,Forward-only: FinalHoldout|Optimised|refit -> test early-stopping split,True,last training label available 2023-10-13 23:00:00 + embargo 24 h <= first eval issue 2023-10-14 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/XGBoost OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13-14,Forward-only: FinalHoldout/Optimised/XGBoost OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/XGBoost OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/LGBM OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13-14,Forward-only: FinalHoldout/Optimised/LGBM OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/LGBM OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/CatBoost OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13-14,Forward-only: FinalHoldout/Optimised/CatBoost OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/CatBoost OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+18,FinalHoldout/Optimised: OOF rows = union of forward-only blocks (each once),True,
+18,FinalHoldout/Optimised: no warm-up row has an OOF prediction,True,
+18,FinalHoldout/Optimised: OOF rows lie inside the outer training partition,True,
+18,FinalHoldout/Optimised: test predictions cover exactly the outer test window,True,
+15,FinalHoldout/Optimised/DL_XGB: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: FinalHoldout/Optimised/DL_XGB meta-train (OOF rows) -> test,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+15,FinalHoldout/Optimised/DL_LGBM: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: FinalHoldout/Optimised/DL_LGBM meta-train (OOF rows) -> test,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+15,FinalHoldout/Optimised/DL_CatBoost: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: FinalHoldout/Optimised/DL_CatBoost meta-train (OOF rows) -> test,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+15,FinalHoldout/Optimised/Mix_RF: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: FinalHoldout/Optimised/Mix_RF meta-train (OOF rows) -> test,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+15,FinalHoldout/Optimised/Mix_ET: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: FinalHoldout/Optimised/Mix_ET meta-train (OOF rows) -> test,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+13-14,Forward-only: FinalHoldout/Optimised/BiLSTM OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 1 early-stopping split,True,last training label available 2022-07-27 05:00:00 + embargo 24 h <= first eval issue 2022-07-28 05:00:00
+13-14,Forward-only: FinalHoldout/Optimised/BiLSTM OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 2 early-stopping split,True,last training label available 2022-12-21 20:00:00 + embargo 24 h <= first eval issue 2022-12-22 20:00:00
+13-14,Forward-only: FinalHoldout/Optimised/BiLSTM OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 3 early-stopping split,True,last training label available 2023-05-18 10:00:00 + embargo 24 h <= first eval issue 2023-05-19 10:00:00
+13,Forward-only: FinalHoldout|Optimised|refit -> test early-stopping split,True,last training label available 2023-10-13 23:00:00 + embargo 24 h <= first eval issue 2023-10-14 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/BiGRU OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 1 early-stopping split,True,last training label available 2022-07-27 05:00:00 + embargo 24 h <= first eval issue 2022-07-28 05:00:00
+13-14,Forward-only: FinalHoldout/Optimised/BiGRU OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 2 early-stopping split,True,last training label available 2022-12-21 20:00:00 + embargo 24 h <= first eval issue 2022-12-22 20:00:00
+13-14,Forward-only: FinalHoldout/Optimised/BiGRU OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 3 early-stopping split,True,last training label available 2023-05-18 10:00:00 + embargo 24 h <= first eval issue 2023-05-19 10:00:00
+13,Forward-only: FinalHoldout|Optimised|refit -> test early-stopping split,True,last training label available 2023-10-13 23:00:00 + embargo 24 h <= first eval issue 2023-10-14 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/TCN OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 1 early-stopping split,True,last training label available 2022-07-27 05:00:00 + embargo 24 h <= first eval issue 2022-07-28 05:00:00
+13-14,Forward-only: FinalHoldout/Optimised/TCN OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 2 early-stopping split,True,last training label available 2022-12-21 20:00:00 + embargo 24 h <= first eval issue 2022-12-22 20:00:00
+13-14,Forward-only: FinalHoldout/Optimised/TCN OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+13,Forward-only: FinalHoldout|Optimised|OOF block 3 early-stopping split,True,last training label available 2023-05-18 10:00:00 + embargo 24 h <= first eval issue 2023-05-19 10:00:00
+13,Forward-only: FinalHoldout|Optimised|refit -> test early-stopping split,True,last training label available 2023-10-13 23:00:00 + embargo 24 h <= first eval issue 2023-10-14 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/XGBoost OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13-14,Forward-only: FinalHoldout/Optimised/XGBoost OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/XGBoost OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/LGBM OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13-14,Forward-only: FinalHoldout/Optimised/LGBM OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/LGBM OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/CatBoost OOF block 1,True,last training label available 2022-08-29 22:00:00 + embargo 24 h <= first eval issue 2022-08-30 22:00:00
+13-14,Forward-only: FinalHoldout/Optimised/CatBoost OOF block 2,True,last training label available 2023-02-09 23:00:00 + embargo 24 h <= first eval issue 2023-02-10 23:00:00
+13-14,Forward-only: FinalHoldout/Optimised/CatBoost OOF block 3,True,last training label available 2023-07-23 23:00:00 + embargo 24 h <= first eval issue 2023-07-24 23:00:00
+18,FinalHoldout/Optimised: OOF rows = union of forward-only blocks (each once),True,
+18,FinalHoldout/Optimised: no warm-up row has an OOF prediction,True,
+18,FinalHoldout/Optimised: OOF rows lie inside the outer training partition,True,
+18,FinalHoldout/Optimised: test predictions cover exactly the outer test window,True,
+15,FinalHoldout/Optimised/DL_XGB: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: FinalHoldout/Optimised/DL_XGB meta-train (OOF rows) -> test,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+15,FinalHoldout/Optimised/DL_LGBM: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: FinalHoldout/Optimised/DL_LGBM meta-train (OOF rows) -> test,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+15,FinalHoldout/Optimised/DL_CatBoost: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: FinalHoldout/Optimised/DL_CatBoost meta-train (OOF rows) -> test,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+15,FinalHoldout/Optimised/Mix_RF: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: FinalHoldout/Optimised/Mix_RF meta-train (OOF rows) -> test,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+15,FinalHoldout/Optimised/Mix_ET: identical meta-feature names and order in OOF training and test,True,
+15,Forward-only: FinalHoldout/Optimised/Mix_ET meta-train (OOF rows) -> test,True,last training label available 2024-01-05 00:00:00 + embargo 24 h <= first eval issue 2024-01-06 00:00:00
+19,Aligned forecasts for 5 models: 10968 common hours,True,
+19,Aligned forecasts for 5 models: 4940 common hours,True,
+20,SHAP additivity for DL_XGB (base + sum SHAP = prediction),True,max abs error 7.84e-04 W/m2 (tree_path_dependent (interventional unsupported: NotImplementedError))
+20,SHAP for DL_XGB covers every meta-feature,True,28 features
+20,SHAP additivity for DL_LGBM (base + sum SHAP = prediction),True,max abs error 7.47e-01 W/m2 (interventional)
+20,SHAP for DL_LGBM covers every meta-feature,True,28 features
+20,SHAP additivity for DL_CatBoost (base + sum SHAP = prediction),True,max abs error 1.25e-12 W/m2 (tree_path_dependent (interventional rejected: additivity error 2.42e+02 W/m2))
+20,SHAP for DL_CatBoost covers every meta-feature,True,28 features
+20,SHAP additivity for Mix_RF (base + sum SHAP = prediction),True,max abs error 3.05e-01 W/m2 (interventional)
+20,SHAP for Mix_RF covers every meta-feature,True,31 features
+20,SHAP additivity for Mix_ET (base + sum SHAP = prediction),True,max abs error 3.00e-05 W/m2 (interventional)
+20,SHAP for Mix_ET covers every meta-feature,True,31 features

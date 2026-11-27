@@ -1,0 +1,151 @@
+2026-11-25 17:51:31 | INFO | RUN_MODE=FULL | device=CPU (no GPU detected — deep learners will be slow in FULL mode) | results -> D:\Project\saudi\Reviewer2_Research_Results
+2026-11-25 17:51:31 | INFO | Forecast: lookback L=24 h, horizon h=1 h, reporting delay d=0 h (assumed), embargo=24 h
+2026-11-25 17:51:35 | INFO | Loaded approah 1 fe datset.csv: 24913 rows x 33 columns
+2026-11-25 17:51:44 | ERROR | VALIDATION FAILED: Recomputed Precipitation_Rolling_Std reproduces the CSV column | 
+2026-11-25 17:51:50 | INFO | Saved figure chronological_split.png
+2026-11-25 17:52:04 | INFO | [Fold1] Optuna XGBoost: running 30 trial(s)
+2026-11-25 17:52:38 | INFO | [Fold1] Optuna LGBM: running 30 trial(s)
+2026-11-25 17:53:03 | INFO | [Fold1] Optuna CatBoost: running 30 trial(s)
+2026-11-25 17:55:15 | INFO | [Fold1] Optuna BiLSTM: running 30 trial(s)
+2026-11-25 18:04:32 | INFO | Saved figure forecast_timeline.png
+2026-11-25 18:04:40 | INFO | Saved figure chronological_split.png
+2026-11-25 18:04:50 | INFO | [Fold1] Optuna BiLSTM: running 30 trial(s)
+2026-11-25 18:16:21 | INFO | [Fold1] Optuna BiGRU: running 30 trial(s)
+2026-11-25 18:28:56 | INFO | [Fold1] Optuna TCN: running 30 trial(s)
+2026-11-25 18:39:20 | INFO | [Fold1] feature selection kept 25/38 features; base-learner tuning finished in 2071 s
+2026-11-25 18:39:33 | INFO | [Fold2] Optuna XGBoost: running 30 trial(s)
+2026-11-25 18:41:34 | INFO | [Fold2] Optuna LGBM: running 30 trial(s)
+2026-11-25 18:43:04 | INFO | [Fold2] Optuna CatBoost: running 30 trial(s)
+2026-11-25 18:46:17 | INFO | [Fold2] Optuna BiLSTM: running 30 trial(s)
+2026-11-25 19:14:06 | INFO | [Fold2] Optuna BiGRU: running 30 trial(s)
+2026-11-25 19:35:47 | INFO | [Fold2] Optuna TCN: running 30 trial(s)
+2026-11-25 20:00:45 | INFO | [Fold2] feature selection kept 25/38 features; base-learner tuning finished in 4885 s
+2026-11-25 20:01:07 | INFO | [Fold3] Optuna XGBoost: running 30 trial(s)
+2026-11-25 20:04:38 | INFO | [Fold3] Optuna LGBM: running 30 trial(s)
+2026-11-25 20:07:39 | INFO | [Fold3] Optuna CatBoost: running 30 trial(s)
+2026-11-25 20:12:42 | INFO | [Fold3] Optuna BiLSTM: running 30 trial(s)
+2026-11-25 21:11:40 | INFO | [Fold3] Optuna BiGRU: running 30 trial(s)
+2026-11-25 22:15:54 | INFO | [Fold3] Optuna TCN: running 30 trial(s)
+2026-11-25 22:42:27 | INFO | [Fold3] feature selection kept 25/38 features; base-learner tuning finished in 9701 s
+2026-11-25 22:57:09 | INFO | [Fold1/Optimised/seed 42] BiLSTM: OOF + refit predictions done
+2026-11-25 23:02:43 | INFO | [Fold1/Optimised/seed 42] BiGRU: OOF + refit predictions done
+2026-11-25 23:07:19 | INFO | [Fold1/Optimised/seed 42] TCN: OOF + refit predictions done
+2026-11-25 23:09:52 | INFO | [Fold1/Unoptimised/seed 42] BiLSTM: OOF + refit predictions done
+2026-11-25 23:12:44 | INFO | [Fold1/Unoptimised/seed 42] BiGRU: OOF + refit predictions done
+2026-11-25 23:14:19 | INFO | [Fold1/Unoptimised/seed 42] TCN: OOF + refit predictions done
+2026-11-25 23:35:40 | INFO | [Fold2/Optimised/seed 42] BiLSTM: OOF + refit predictions done
+2026-11-25 23:50:07 | INFO | [Fold2/Optimised/seed 42] BiGRU: OOF + refit predictions done
+2026-11-26 00:03:13 | INFO | [Fold2/Optimised/seed 42] TCN: OOF + refit predictions done
+2026-11-26 00:08:34 | INFO | [Fold2/Unoptimised/seed 42] BiLSTM: OOF + refit predictions done
+2026-11-26 00:14:35 | INFO | [Fold2/Unoptimised/seed 42] BiGRU: OOF + refit predictions done
+2026-11-26 00:17:01 | INFO | [Fold2/Unoptimised/seed 42] TCN: OOF + refit predictions done
+2026-11-26 00:53:23 | INFO | [Fold3/Optimised/seed 42] BiLSTM: OOF + refit predictions done
+2026-11-26 01:14:18 | INFO | [Fold3/Optimised/seed 42] BiGRU: OOF + refit predictions done
+2026-11-26 01:22:09 | INFO | [Fold3/Optimised/seed 42] TCN: OOF + refit predictions done
+2026-11-26 01:27:07 | INFO | [Fold3/Unoptimised/seed 42] BiLSTM: OOF + refit predictions done
+2026-11-26 01:32:33 | INFO | [Fold3/Unoptimised/seed 42] BiGRU: OOF + refit predictions done
+2026-11-26 01:34:50 | INFO | [Fold3/Unoptimised/seed 42] TCN: OOF + refit predictions done
+2026-11-26 05:36:13 | INFO | [Fold1/Optimised/seed 42] XGBoost: OOF + refit predictions done
+2026-11-26 05:36:14 | INFO | [Fold1/Optimised/seed 42] LGBM: OOF + refit predictions done
+2026-11-26 05:36:16 | INFO | [Fold1/Optimised/seed 42] CatBoost: OOF + refit predictions done
+2026-11-26 05:36:17 | INFO | [Fold1/Unoptimised/seed 42] XGBoost: OOF + refit predictions done
+2026-11-26 05:36:18 | INFO | [Fold1/Unoptimised/seed 42] LGBM: OOF + refit predictions done
+2026-11-26 05:36:20 | INFO | [Fold1/Unoptimised/seed 42] CatBoost: OOF + refit predictions done
+2026-11-26 05:36:21 | INFO | [Fold2/Optimised/seed 42] XGBoost: OOF + refit predictions done
+2026-11-26 05:36:23 | INFO | [Fold2/Optimised/seed 42] LGBM: OOF + refit predictions done
+2026-11-26 05:36:27 | INFO | [Fold2/Optimised/seed 42] CatBoost: OOF + refit predictions done
+2026-11-26 05:36:28 | INFO | [Fold2/Unoptimised/seed 42] XGBoost: OOF + refit predictions done
+2026-11-26 05:36:28 | INFO | [Fold2/Unoptimised/seed 42] LGBM: OOF + refit predictions done
+2026-11-26 05:36:31 | INFO | [Fold2/Unoptimised/seed 42] CatBoost: OOF + refit predictions done
+2026-11-26 05:36:33 | INFO | [Fold3/Optimised/seed 42] XGBoost: OOF + refit predictions done
+2026-11-26 05:36:35 | INFO | [Fold3/Optimised/seed 42] LGBM: OOF + refit predictions done
+2026-11-26 05:36:46 | INFO | [Fold3/Optimised/seed 42] CatBoost: OOF + refit predictions done
+2026-11-26 05:36:47 | INFO | [Fold3/Unoptimised/seed 42] XGBoost: OOF + refit predictions done
+2026-11-26 05:36:48 | INFO | [Fold3/Unoptimised/seed 42] LGBM: OOF + refit predictions done
+2026-11-26 05:36:52 | INFO | [Fold3/Unoptimised/seed 42] CatBoost: OOF + refit predictions done
+2026-11-26 05:38:16 | INFO | [Fold1] Optuna DL_XGB: running 30 trial(s)
+2026-11-26 05:43:49 | INFO | [Fold1] Optuna DL_LGBM: running 30 trial(s)
+2026-11-26 05:49:01 | INFO | [Fold1] Optuna DL_CatBoost: running 30 trial(s)
+2026-11-26 05:55:14 | INFO | [Fold1] Optuna Mix_RF: running 20 trial(s)
+2026-11-26 05:58:55 | INFO | [Fold1] Optuna Mix_ET: running 20 trial(s)
+2026-11-26 06:02:31 | INFO | [Fold1/Optimised] five meta-learners trained on OOF rows and evaluated on the outer test window
+2026-11-26 06:02:35 | INFO | [Fold1/Unoptimised] five meta-learners trained on OOF rows and evaluated on the outer test window
+2026-11-26 06:02:35 | INFO | [Fold2] Optuna DL_XGB: running 30 trial(s)
+2026-11-26 06:07:58 | INFO | [Fold2] Optuna DL_LGBM: running 30 trial(s)
+2026-11-26 06:13:11 | INFO | [Fold2] Optuna DL_CatBoost: running 30 trial(s)
+2026-11-26 06:19:05 | INFO | [Fold2] Optuna Mix_RF: running 20 trial(s)
+2026-11-26 06:22:41 | INFO | [Fold2] Optuna Mix_ET: running 20 trial(s)
+2026-11-26 06:26:12 | INFO | [Fold2/Optimised] five meta-learners trained on OOF rows and evaluated on the outer test window
+2026-11-26 06:26:16 | INFO | [Fold2/Unoptimised] five meta-learners trained on OOF rows and evaluated on the outer test window
+2026-11-26 06:26:16 | INFO | [Fold3] Optuna DL_XGB: running 30 trial(s)
+2026-11-26 06:32:24 | INFO | [Fold3] Optuna DL_LGBM: running 30 trial(s)
+2026-11-26 06:37:27 | INFO | [Fold3] Optuna DL_CatBoost: running 30 trial(s)
+2026-11-26 06:45:35 | INFO | [Fold3] Optuna Mix_RF: running 20 trial(s)
+2026-11-26 06:49:34 | INFO | [Fold3] Optuna Mix_ET: running 20 trial(s)
+2026-11-26 06:53:05 | INFO | [Fold3/Optimised] five meta-learners trained on OOF rows and evaluated on the outer test window
+2026-11-26 06:53:09 | INFO | [Fold3/Unoptimised] five meta-learners trained on OOF rows and evaluated on the outer test window
+2026-11-26 10:37:13 | INFO | [Fold1/Optimised] five meta-learners trained on OOF rows and evaluated on the outer test window
+2026-11-26 10:37:16 | INFO | [Fold1/Unoptimised] five meta-learners trained on OOF rows and evaluated on the outer test window
+2026-11-26 10:37:20 | INFO | [Fold2/Optimised] five meta-learners trained on OOF rows and evaluated on the outer test window
+2026-11-26 10:37:24 | INFO | [Fold2/Unoptimised] five meta-learners trained on OOF rows and evaluated on the outer test window
+2026-11-26 10:37:30 | INFO | [Fold3/Optimised] five meta-learners trained on OOF rows and evaluated on the outer test window
+2026-11-26 10:37:34 | INFO | [Fold3/Unoptimised] five meta-learners trained on OOF rows and evaluated on the outer test window
+2026-11-26 10:54:02 | INFO | Selected model (outer folds, frozen before holdout): Mix_ET
+2026-11-26 10:54:12 | INFO | Final holdout UNLOCKED: model selection frozen in model_selection.json (Section 16)
+2026-11-26 10:54:31 | INFO | [FinalHoldout] Optuna XGBoost: running 30 trial(s)
+2026-11-26 11:00:40 | INFO | [FinalHoldout] Optuna LGBM: running 30 trial(s)
+2026-11-26 11:06:16 | INFO | [FinalHoldout] Optuna CatBoost: running 30 trial(s)
+2026-11-26 11:13:04 | INFO | [FinalHoldout] Optuna BiLSTM: running 30 trial(s)
+2026-11-26 13:44:49 | INFO | [FinalHoldout] Optuna BiGRU: running 30 trial(s)
+2026-11-26 17:13:16 | INFO | [FinalHoldout] Optuna TCN: running 30 trial(s)
+2026-11-26 18:38:54 | INFO | [FinalHoldout/Optimised/seed 42] BiLSTM: OOF + refit predictions done
+2026-11-26 18:59:52 | INFO | [FinalHoldout/Optimised/seed 42] BiGRU: OOF + refit predictions done
+2026-11-26 19:11:32 | INFO | [FinalHoldout/Optimised/seed 42] TCN: OOF + refit predictions done
+2026-11-26 19:11:35 | INFO | [FinalHoldout/Optimised/seed 42] XGBoost: OOF + refit predictions done
+2026-11-26 19:11:38 | INFO | [FinalHoldout/Optimised/seed 42] LGBM: OOF + refit predictions done
+2026-11-26 19:11:47 | INFO | [FinalHoldout/Optimised/seed 42] CatBoost: OOF + refit predictions done
+2026-11-26 19:11:47 | INFO | [FinalHoldout] Optuna DL_XGB: running 30 trial(s)
+2026-11-26 19:18:18 | INFO | [FinalHoldout] Optuna DL_LGBM: running 30 trial(s)
+2026-11-26 19:24:40 | INFO | [FinalHoldout] Optuna DL_CatBoost: running 30 trial(s)
+2026-11-26 19:32:10 | INFO | [FinalHoldout] Optuna Mix_RF: running 20 trial(s)
+2026-11-26 19:37:12 | INFO | [FinalHoldout] Optuna Mix_ET: running 20 trial(s)
+2026-11-26 19:53:47 | INFO | [FinalHoldout/Unoptimised/seed 42] BiLSTM: OOF + refit predictions done
+2026-11-26 20:05:59 | INFO | [FinalHoldout/Unoptimised/seed 42] BiGRU: OOF + refit predictions done
+2026-11-26 20:10:18 | INFO | [FinalHoldout/Unoptimised/seed 42] TCN: OOF + refit predictions done
+2026-11-26 20:10:19 | INFO | [FinalHoldout/Unoptimised/seed 42] XGBoost: OOF + refit predictions done
+2026-11-26 20:10:21 | INFO | [FinalHoldout/Unoptimised/seed 42] LGBM: OOF + refit predictions done
+2026-11-26 20:10:25 | INFO | [FinalHoldout/Unoptimised/seed 42] CatBoost: OOF + refit predictions done
+2026-11-26 20:33:11 | INFO | [FinalHoldout/Optimised/seed 7] BiLSTM: OOF + refit predictions done
+2026-11-26 20:48:55 | INFO | [FinalHoldout/Optimised/seed 7] BiGRU: OOF + refit predictions done
+2026-11-26 21:00:16 | INFO | [FinalHoldout/Optimised/seed 7] TCN: OOF + refit predictions done
+2026-11-26 21:00:18 | INFO | [FinalHoldout/Optimised/seed 7] XGBoost: OOF + refit predictions done
+2026-11-26 21:00:21 | INFO | [FinalHoldout/Optimised/seed 7] LGBM: OOF + refit predictions done
+2026-11-26 21:00:28 | INFO | [FinalHoldout/Optimised/seed 7] CatBoost: OOF + refit predictions done
+2026-11-26 21:00:32 | INFO | [FinalHoldout] seed-variability rerun with seed 7 complete
+2026-11-26 21:15:59 | INFO | [FinalHoldout/Optimised/seed 2024] BiLSTM: OOF + refit predictions done
+2026-11-26 21:32:46 | INFO | [FinalHoldout/Optimised/seed 2024] BiGRU: OOF + refit predictions done
+2026-11-26 21:46:23 | INFO | [FinalHoldout/Optimised/seed 2024] TCN: OOF + refit predictions done
+2026-11-26 21:46:25 | INFO | [FinalHoldout/Optimised/seed 2024] XGBoost: OOF + refit predictions done
+2026-11-26 21:46:27 | INFO | [FinalHoldout/Optimised/seed 2024] LGBM: OOF + refit predictions done
+2026-11-26 21:46:35 | INFO | [FinalHoldout/Optimised/seed 2024] CatBoost: OOF + refit predictions done
+2026-11-26 21:46:38 | INFO | [FinalHoldout] seed-variability rerun with seed 2024 complete
+2026-11-26 21:48:46 | INFO | Saved figure statistical_comparison.png
+2026-11-26 21:50:02 | WARNING | SHAP DL_XGB: interventional not supported (NotImplementedError: Categorical split is not yet supported. You can still use TreeExplainer with `feature_perturbation=tree_path_dependent`.); using tree_path_dependent
+2026-11-26 21:50:04 | INFO | Saved figure DL_XGB_full_shap.png
+2026-11-26 21:50:05 | INFO | Saved figure DL_XGB_original_variables_partial_shap.png
+2026-11-26 21:50:16 | INFO | Saved figure DL_LGBM_full_shap.png
+2026-11-26 21:50:16 | INFO | Saved figure DL_LGBM_original_variables_partial_shap.png
+2026-11-26 21:50:21 | WARNING | SHAP DL_CatBoost: interventional additivity error 2.42e+02 W/m2 exceeds tolerance; using exact tree_path_dependent
+2026-11-26 21:50:23 | INFO | Saved figure DL_CatBoost_full_shap.png
+2026-11-26 21:50:24 | INFO | Saved figure DL_CatBoost_original_variables_partial_shap.png
+2026-11-26 21:50:35 | INFO | Saved figure Mix_RF_full_shap.png
+2026-11-26 21:50:35 | INFO | Saved figure Mix_RF_original_variables_partial_shap.png
+2026-11-26 21:50:57 | INFO | Saved figure Mix_ET_full_shap.png
+2026-11-26 21:50:58 | INFO | Saved figure Mix_ET_original_variables_partial_shap.png
+2026-11-26 21:50:59 | INFO | Saved figure meta_feature_correlation_configuration1.png
+2026-11-26 21:51:00 | INFO | Saved figure meta_feature_correlation_configuration2.png
+2026-11-26 21:51:02 | INFO | Saved figure full_shap_comparison.png
+2026-11-26 21:52:19 | INFO | Saved figure chronological_evaluation_schematic.png
+2026-11-26 21:52:20 | INFO | Saved figure oof_workflow_configuration1.png
+2026-11-26 21:52:20 | INFO | Saved figure oof_workflow_configuration2.png
+2026-11-26 21:52:21 | INFO | Saved figure model_performance_comparison.png

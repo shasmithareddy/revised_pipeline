@@ -1,0 +1,23 @@
+Feature,Construction_found,Max_abs_reproduction_error,Causal_relative_to_its_row
+Solar_Radiation_All_Sky_Lag_1,Solar_Radiation_All_Sky.shift(1) (value of hour tau-1 on row tau),0.0,True
+Air_Temperature_Lag_1,Air_Temperature.shift(1) (value of hour tau-1 on row tau),0.0,True
+Humidity_Lag_1,Humidity.shift(1) (value of hour tau-1 on row tau),0.0,True
+Wind_Speed_Lag_1,Wind_Speed.shift(1) (value of hour tau-1 on row tau),0.0,True
+Solar_Radiation_All_Sky_Lag_2,Solar_Radiation_All_Sky.shift(2) (value of hour tau-2 on row tau),0.0,True
+Air_Temperature_Lag_2,Air_Temperature.shift(2) (value of hour tau-2 on row tau),0.0,True
+Humidity_Lag_2,Humidity.shift(2) (value of hour tau-2 on row tau),0.0,True
+Wind_Speed_Lag_2,Wind_Speed.shift(2) (value of hour tau-2 on row tau),0.0,True
+Solar_Radiation_All_Sky_Lag_3,Solar_Radiation_All_Sky.shift(3) (value of hour tau-3 on row tau),0.0,True
+Air_Temperature_Lag_3,Air_Temperature.shift(3) (value of hour tau-3 on row tau),0.0,True
+Humidity_Lag_3,Humidity.shift(3) (value of hour tau-3 on row tau),0.0,True
+Wind_Speed_Lag_3,Wind_Speed.shift(3) (value of hour tau-3 on row tau),0.0,True
+Temp_Rolling_Mean,"mean of Air_Temperature, window 24 h, trailing incl. current hour",1.2827991019225099e-17,True
+Humidity_Rolling_Mean,"mean of Humidity, window 24 h, trailing incl. current hour",3.1614501650509495e-17,True
+Wind_Speed_Rolling_Mean,"mean of Wind_Speed, window 24 h, trailing incl. current hour",2.5287406607613552e-17,True
+Precipitation_Rolling_Mean,"mean of Precipitation, window 24 h, trailing incl. current hour",4.372997850875436e-18,True
+Temp_Rolling_Std,"std of Air_Temperature, window 24 h, trailing incl. current hour",9.154778902112817e-17,True
+Humidity_Rolling_Std,"std of Humidity, window 24 h, trailing incl. current hour",4.732576346466054e-16,True
+Wind_Speed_Rolling_Std,"std of Wind_Speed, window 24 h, trailing incl. current hour",4.205381346916636e-17,True
+Precipitation_Rolling_Std,"std of Precipitation, window 24 h, trailing incl. current hour",3.12003202291134e-09,True
+Temp_Humidity_Interaction,Air_Temperature x Humidity (same hour),9.974659986866641e-17,True
+Fourier_Transform_Solar_Radiation,spectral magnitude of the irradiance series assigned to row positions; not reproducible from past values (|FFT| reproduction error 14613.9),14613.884659660895,False

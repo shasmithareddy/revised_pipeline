@@ -1,0 +1,51 @@
+Feature,Group,Definition,Learned_parameters,Used_by
+Air_Temperature,Meteorological observation,Air_Temperature at r = t - d,none,tree base learners + meta-learners (if selected in fold)
+Dew_Point_Temperature,Meteorological observation,Dew_Point_Temperature at r = t - d,none,tree base learners + meta-learners (if selected in fold)
+Wet_Bulb_Temperature,Meteorological observation,Wet_Bulb_Temperature at r = t - d,none,tree base learners + meta-learners (if selected in fold)
+Humidity,Meteorological observation,Humidity at r = t - d,none,tree base learners + meta-learners (if selected in fold)
+Precipitation,Meteorological observation,Precipitation at r = t - d,none,tree base learners + meta-learners (if selected in fold)
+Wind_Speed,Meteorological observation,Wind_Speed at r = t - d,none,tree base learners + meta-learners (if selected in fold)
+Air_Temperature_Lag_1,Meteorological observation,Air_Temperature at r - 1,none,tree base learners + meta-learners (if selected in fold)
+Air_Temperature_Lag_2,Meteorological observation,Air_Temperature at r - 2,none,tree base learners + meta-learners (if selected in fold)
+Air_Temperature_Lag_3,Meteorological observation,Air_Temperature at r - 3,none,tree base learners + meta-learners (if selected in fold)
+Humidity_Lag_1,Meteorological observation,Humidity at r - 1,none,tree base learners + meta-learners (if selected in fold)
+Humidity_Lag_2,Meteorological observation,Humidity at r - 2,none,tree base learners + meta-learners (if selected in fold)
+Humidity_Lag_3,Meteorological observation,Humidity at r - 3,none,tree base learners + meta-learners (if selected in fold)
+Wind_Speed_Lag_1,Meteorological observation,Wind_Speed at r - 1,none,tree base learners + meta-learners (if selected in fold)
+Wind_Speed_Lag_2,Meteorological observation,Wind_Speed at r - 2,none,tree base learners + meta-learners (if selected in fold)
+Wind_Speed_Lag_3,Meteorological observation,Wind_Speed at r - 3,none,tree base learners + meta-learners (if selected in fold)
+Temp_Rolling_Mean,Meteorological observation,"trailing 24-h mean of Air_Temperature over [r-23, r]",none,tree base learners + meta-learners (if selected in fold)
+Temp_Rolling_Std,Meteorological observation,"trailing 24-h std of Air_Temperature over [r-23, r]",none,tree base learners + meta-learners (if selected in fold)
+Humidity_Rolling_Mean,Meteorological observation,"trailing 24-h mean of Humidity over [r-23, r]",none,tree base learners + meta-learners (if selected in fold)
+Humidity_Rolling_Std,Meteorological observation,"trailing 24-h std of Humidity over [r-23, r]",none,tree base learners + meta-learners (if selected in fold)
+Wind_Speed_Rolling_Mean,Meteorological observation,"trailing 24-h mean of Wind_Speed over [r-23, r]",none,tree base learners + meta-learners (if selected in fold)
+Wind_Speed_Rolling_Std,Meteorological observation,"trailing 24-h std of Wind_Speed over [r-23, r]",none,tree base learners + meta-learners (if selected in fold)
+Precipitation_Rolling_Mean,Meteorological observation,"trailing 24-h mean of Precipitation over [r-23, r]",none,tree base learners + meta-learners (if selected in fold)
+Precipitation_Rolling_Std,Meteorological observation,"trailing 24-h std of Precipitation over [r-23, r]",none,tree base learners + meta-learners (if selected in fold)
+Temp_Humidity_Interaction,Meteorological observation,Air_Temperature x Humidity at r,none,tree base learners + meta-learners (if selected in fold)
+SolarRad_AllSky_Lag_0,Irradiance history,GHI (W/m2) at r - 0,none,tree base learners + meta-learners (if selected in fold)
+SolarRad_AllSky_Lag_1,Irradiance history,GHI (W/m2) at r - 1,none,tree base learners + meta-learners (if selected in fold)
+SolarRad_AllSky_Lag_2,Irradiance history,GHI (W/m2) at r - 2,none,tree base learners + meta-learners (if selected in fold)
+SolarRad_AllSky_Lag_3,Irradiance history,GHI (W/m2) at r - 3,none,tree base learners + meta-learners (if selected in fold)
+SolarRad_AllSky_Rolling_Mean_24,Irradiance history,"trailing 24-h mean GHI over [r-23, r]",none,tree base learners + meta-learners (if selected in fold)
+SolarRad_AllSky_SameHour_PrevDay,Irradiance history,"GHI at t + h - 24 (same hour, previous day)",none,tree base learners + meta-learners (if selected in fold)
+Target_Month,Calendar / astronomical (target hour),Month of the target hour t + h (deterministic),none,tree base learners + meta-learners (if selected in fold)
+Target_Day_of_Week,Calendar / astronomical (target hour),Day_of_Week of the target hour t + h (deterministic),none,tree base learners + meta-learners (if selected in fold)
+Target_Hour_sin,Calendar / astronomical (target hour),Hour_sin of the target hour t + h (deterministic),none,tree base learners + meta-learners (if selected in fold)
+Target_Hour_cos,Calendar / astronomical (target hour),Hour_cos of the target hour t + h (deterministic),none,tree base learners + meta-learners (if selected in fold)
+Target_DoY_sin,Calendar / astronomical (target hour),DoY_sin of the target hour t + h (deterministic),none,tree base learners + meta-learners (if selected in fold)
+Target_DoY_cos,Calendar / astronomical (target hour),DoY_cos of the target hour t + h (deterministic),none,tree base learners + meta-learners (if selected in fold)
+Target_ETR_Horizontal,Calendar / astronomical (target hour),ETR_Horizontal of the target hour t + h (deterministic),none,tree base learners + meta-learners (if selected in fold)
+Target_Cos_Zenith,Calendar / astronomical (target hour),Cos_Zenith of the target hour t + h (deterministic),none,tree base learners + meta-learners (if selected in fold)
+seq:Air_Temperature,Sequence step feature,"Air_Temperature at each step tau in [r-L+1, r]",min-max scaler fitted per training partition,"BiLSTM, BiGRU, TCN"
+seq:Dew_Point_Temperature,Sequence step feature,"Dew_Point_Temperature at each step tau in [r-L+1, r]",min-max scaler fitted per training partition,"BiLSTM, BiGRU, TCN"
+seq:Wet_Bulb_Temperature,Sequence step feature,"Wet_Bulb_Temperature at each step tau in [r-L+1, r]",min-max scaler fitted per training partition,"BiLSTM, BiGRU, TCN"
+seq:Humidity,Sequence step feature,"Humidity at each step tau in [r-L+1, r]",min-max scaler fitted per training partition,"BiLSTM, BiGRU, TCN"
+seq:Precipitation,Sequence step feature,"Precipitation at each step tau in [r-L+1, r]",min-max scaler fitted per training partition,"BiLSTM, BiGRU, TCN"
+seq:Wind_Speed,Sequence step feature,"Wind_Speed at each step tau in [r-L+1, r]",min-max scaler fitted per training partition,"BiLSTM, BiGRU, TCN"
+seq:GHI_Wm2,Sequence step feature,"GHI_Wm2 at each step tau in [r-L+1, r]",min-max scaler fitted per training partition,"BiLSTM, BiGRU, TCN"
+seq:Hour_sin,Sequence step feature,"Hour_sin at each step tau in [r-L+1, r]",min-max scaler fitted per training partition,"BiLSTM, BiGRU, TCN"
+seq:Hour_cos,Sequence step feature,"Hour_cos at each step tau in [r-L+1, r]",min-max scaler fitted per training partition,"BiLSTM, BiGRU, TCN"
+seq:DoY_sin,Sequence step feature,"DoY_sin at each step tau in [r-L+1, r]",min-max scaler fitted per training partition,"BiLSTM, BiGRU, TCN"
+seq:DoY_cos,Sequence step feature,"DoY_cos at each step tau in [r-L+1, r]",min-max scaler fitted per training partition,"BiLSTM, BiGRU, TCN"
+seq:ETR_Horizontal,Sequence step feature,"ETR_Horizontal at each step tau in [r-L+1, r]",min-max scaler fitted per training partition,"BiLSTM, BiGRU, TCN"

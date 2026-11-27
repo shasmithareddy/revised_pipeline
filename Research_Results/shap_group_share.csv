@@ -1,0 +1,6 @@
+Model,Base-learner prediction (boosting),Base-learner prediction (deep),Calendar / astronomical (target hour),Irradiance history,Meteorological observation
+DL_XGB,0.0,91.09,5.42,2.63,0.86
+DL_LGBM,0.0,92.03,4.91,1.88,1.18
+DL_CatBoost,0.0,60.04,22.38,14.85,2.73
+Mix_RF,18.25,79.24,2.02,0.28,0.2
+Mix_ET,48.7,43.28,5.41,2.46,0.15

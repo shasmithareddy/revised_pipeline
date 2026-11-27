@@ -1,0 +1,7 @@
+Item,Count
+Hourly stamps on the grid,24913
+Excluded: insufficient look-back at series start or target beyond series end,24
+Excluded: target hour missing / fill value,219
+Excluded: look-back window contains a missing hour,24
+Excluded: tabular feature missing,0
+Valid forecast samples,24646

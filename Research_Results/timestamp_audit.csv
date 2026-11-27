@@ -1,0 +1,16 @@
+Check,Value,Note
+Rows after parsing,24913,
+Unparseable timestamps,0,must be 0
+File already in chronological order,True,
+Duplicate timestamps,0,kept first if > 0
+Duplicate full rows,0,
+First timestamp,2021-10-05 23:00:00,
+Last timestamp,2024-08-08 23:00:00,
+Expected hourly stamps,24913,
+Missing hourly stamps,0,reindexed to a complete hourly grid; missing rows are NaN
+Irregular intervals (diff != 1 h),0,
+Diurnal centroid of hourly labels (h),11.388,mean daytime excess irradiance
+"Theoretical mean solar noon, Riyadh, UTC+3 (h)",11.89,"NOAA equations, configured coordinates"
+Most consistent labelling hypothesis,"Local time UTC+3, interval_start (label = start of hourly mean)",EMPIRICAL CONSISTENCY ONLY — not a verification of provider metadata
+Configured convention used by the pipeline,interval_start,ASSUMPTION
+Configured timezone,"Asia/Riyadh local standard time, UTC+03:00 (assumed; no DST)",ASSUMPTION

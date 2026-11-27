@@ -1,0 +1,38 @@
+{
+  "selected_model": "Mix_ET",
+  "criterion": "lowest pooled outer-fold MAE_Wm2 (Optimised stacks)",
+  "ranking": [
+    {
+      "Model": "Mix_ET",
+      "MAE_Wm2": 8.781758887038343,
+      "RMSE_Wm2": 21.300796992410444,
+      "R2": 0.9956783067131363
+    },
+    {
+      "Model": "Mix_RF",
+      "MAE_Wm2": 9.432939512811737,
+      "RMSE_Wm2": 22.23373654676206,
+      "R2": 0.9952914504461008
+    },
+    {
+      "Model": "DL_LGBM",
+      "MAE_Wm2": 9.551384783276498,
+      "RMSE_Wm2": 21.831297914199844,
+      "R2": 0.9954603606995452
+    },
+    {
+      "Model": "DL_XGB",
+      "MAE_Wm2": 9.775304167112381,
+      "RMSE_Wm2": 22.051622098615635,
+      "R2": 0.9953682691195314
+    },
+    {
+      "Model": "DL_CatBoost",
+      "MAE_Wm2": 12.00139779503764,
+      "RMSE_Wm2": 24.740217020256374,
+      "R2": 0.994169990738576
+    }
+  ],
+  "decided_at": "2026-11-26T10:54:02",
+  "holdout_locked_at_decision": true
+}

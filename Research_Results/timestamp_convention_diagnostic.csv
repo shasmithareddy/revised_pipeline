@@ -1,0 +1,5 @@
+Hypothesis,Implied_centroid_clock_h,Theoretical_solar_noon_h,Abs_difference_minutes
+"Local time UTC+3, interval_start (label = start of hourly mean)",11.888039953395221,11.88998817944308,0.11689356287149621
+"Local time UTC+3, instantaneous / centred",11.388039953395221,11.88998817944308,30.116893562871496
+"Local time UTC+3, interval_end (label = end of hourly mean)",10.888039953395221,11.88998817944308,60.116893562871496
+"UTC labels, interval_start",11.888039953395221,8.88998817944308,179.8831064371285

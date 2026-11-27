@@ -1,0 +1,16 @@
+{
+  "equation": "GHI = T_MIN + (y_norm - v_fill) * (T_MAX - T_MIN)",
+  "v_fill": 0.0,
+  "v_night": 0.473949388,
+  "T_MIN_Wm2": -999.0,
+  "T_MAX_Wm2": 1108.8200020800532,
+  "legacy_range_Wm2": 2107.820002080053,
+  "source": "derived: fill value -> scale minimum, night-time level -> 0 W/m2",
+  "n_fill_hours_set_missing": 219,
+  "n_fill_runs": 2,
+  "trailing_fill_hours_at_series_end": 216,
+  "fill_period_first": "2024-01-16 00:00:00",
+  "fill_period_last": "2024-08-08 23:00:00",
+  "reconstructed_max_GHI_Wm2": 1108.8200020800532,
+  "night_fraction": 0.47786296311162846
+}
